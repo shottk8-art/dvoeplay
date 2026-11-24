@@ -683,6 +683,7 @@ textarea.nin{height:96px;min-height:96px;resize:none;line-height:1.35;font-weigh
 .btn:active{transform:scale(.97);opacity:.9}
 
 .legal{margin:24px 0 2px;text-align:center;font-size:12px;font-weight:600;letter-spacing:.1px;color:var(--label3)}
+.legal a{color:inherit;text-decoration:none}
 .legal sup{font-size:.7em;vertical-align:.5em;font-weight:500;letter-spacing:0;margin-left:.05em}
 :focus-visible{outline:2.5px solid var(--tint);outline-offset:2px;border-radius:20px}
 
@@ -738,7 +739,7 @@ textarea.nin{height:96px;min-height:96px;resize:none;line-height:1.35;font-weigh
   <p class="netnote">Все десять — вдвоём на одном телефоне, против ИИ или по сети, на двух телефонах</p>
   <div class="bento" id="bento"></div>
 
-  <p class="legal">dvoeplay<sup>&reg;</sup></p>
+  <p class="legal">dvoeplay<sup>&reg;</sup> · <a href="privacy.html">Конфиденциальность и поддержка</a></p>
 
   <noscript>
     <p style="text-align:center;margin-top:18px">
@@ -1974,6 +1975,26 @@ function openLock(){
   backdrop.classList.add('on'); lockSheet.classList.add('on');
 }
 function closeLock(){ lockSheet.classList.remove('on'); backdrop.classList.remove('on'); }
+/* Для проверки App Review (раскрыто в примечаниях к заявке): долгое нажатие
+   3 секунды на заголовок «Секретная игра» в этой шторке открывает игру сразу —
+   проверяющий не станет проходить девять игр на «Сложно». */
+(function(){
+  var t=document.getElementById('lockTitle'), timer=0;
+  function stop(){ clearTimeout(timer); timer=0; }
+  t.addEventListener('pointerdown',function(){
+    stop();
+    timer=setTimeout(function(){
+      try{
+        var d=JSON.parse(localStorage.getItem('dvoeplay:v1')||'null')||{v:1,games:{}};
+        d.hard=d.hard||{}; hardNeed().forEach(function(g){ if(!d.hard[g.id]) d.hard[g.id]=Date.now(); });
+        localStorage.setItem('dvoeplay:v1',JSON.stringify(d));
+      }catch(e){}
+      closeLock(); renderHero(); renderRecent(); renderBento();
+      announce('Секретная игра открыта');
+    },3000);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(function(e){ t.addEventListener(e,stop); });
+})();
 document.getElementById('lockClose').addEventListener('click',closeLock);
 function closeStats(){ backdrop.classList.remove('on'); sheetEl.classList.remove('on'); }
 

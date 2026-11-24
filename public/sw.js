@@ -26,9 +26,10 @@
    v7 — 07.10.2026, общий слой движения motion.css / motion.js;
    v8 — 08.10.2026, «Доббль»: два диска и цветные значки;
    v9 — 08.10.2026, новый набор иллюстраций «Доббля» и безопасные поля рисунков;
-   v10 — 08.10.2026, замкнутые контуры шести предметов и четыре листа клевера. */
+   v10 — 08.10.2026, замкнутые контуры шести предметов и четыре листа клевера;
+   v11 — 24.11.2026, страница конфиденциальности и поддержки privacy.html. */
 
-const VERSION = 'dvoeplay-v10';
+const VERSION = 'dvoeplay-v11';
 
 /* всё, без чего приложение не откроется без сети; список сверяет audit.py */
 const FILES = [
@@ -49,7 +50,8 @@ const FILES = [
   'viselica.html',
   'zahlopni-yaschik.html',
   'dobble.html',
-  'vzlomshik.html'
+  'vzlomshik.html',
+  'privacy.html'
 ];
 
 self.addEventListener('install', (e) => {

@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- Скриншот App Store с подписью (1320×2868, iPhone 6.9″). Параметры: ?img=raw/1.png&t=<заголовок, | — перенос>&s=<подстрока>.
+     Картинки делает make.mjs. Цвета сборника: тёмный фон #1C1C1E, красное и жёлтое свечение, как у фишек. -->
+<html lang="ru"><head><meta charset="utf-8"><title>DVOEPLAY GAMES — скриншот</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1320px;height:2868px;overflow:hidden;background:#1C1C1E}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+  .bg{position:absolute;inset:0;background:
+      radial-gradient(60% 34% at 18% 6%,rgba(231,54,43,.55),rgba(231,54,43,0) 70%),
+      radial-gradient(55% 32% at 88% 10%,rgba(245,190,10,.45),rgba(245,190,10,0) 70%),
+      radial-gradient(70% 30% at 50% 100%,rgba(231,54,43,.22),rgba(231,54,43,0) 70%),
+      #1C1C1E}
+  .cap{position:absolute;left:90px;right:90px;top:170px;text-align:center}
+  h1{font-size:100px;line-height:1.08;font-weight:800;letter-spacing:-.035em;white-space:nowrap}
+  p{margin-top:34px;font-size:54px;line-height:1.22;font-weight:500;color:rgba(255,255,255,.78);letter-spacing:-.01em}
+  .phone{position:absolute;left:50%;top:600px;width:1000px;transform:translateX(-50%);
+         border-radius:96px;overflow:hidden;border:10px solid #2C2C2E;background:#F2F2F7;
+         box-shadow:0 0 0 2px rgba(255,255,255,.12),0 40px 120px rgba(0,0,0,.6)}
+  .phone img{display:block;width:100%;margin-top:120px}
+  .island{position:absolute;left:50%;top:31px;width:216px;height:84px;margin-left:-108px;border-radius:42px;background:#000}
+</style></head>
+<body>
+<div class="bg"></div>
+<div class="cap"><h1 id="t"></h1><p id="s"></p></div>
+<div class="phone"><img id="img" src="raw/1.png" alt="Экран игры"><span class="island"></span></div>
+<script>
+  var q=new URLSearchParams(location.search);
+  document.getElementById('t').innerHTML=(q.get('t')||'').replace(/\|/g,'<br>');
+  document.getElementById('s').textContent=q.get('s')||'';
+  document.getElementById('img').src=q.get('img')||'raw/1.png';
+  var h=document.getElementById('t'), fs=100;
+  while(h.scrollWidth>h.clientWidth+1 && fs>60){ fs-=2; h.style.fontSize=fs+'px'; }
+</script>
+</body></html>

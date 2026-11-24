@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1C1E" media="(prefers-color-scheme: dark)">
+<title>dvoeplay — конфиденциальность и поддержка</title>
+<meta name="description" content="Политика конфиденциальности и поддержка сборника игр для двоих dvoeplay (DVOEPLAY GAMES).">
+<script>
+/* тема — как у всего сборника: выбор игрока из общей памяти dvoeplay:v1, иначе телефон */
+(function(){try{
+  var t=(JSON.parse(localStorage.getItem('dvoeplay:v1')||'{}')||{}).theme;
+  if(t==='light'||t==='dark') document.documentElement.setAttribute('data-theme',t);
+}catch(e){}})();
+</script>
+<style>
+  :root{--bg:#F2F2F7;--surface:#fff;--label:#1C1C1E;--label2:rgba(60,60,67,.72);--sep:rgba(60,60,67,.18);--link:#0A72E8}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C1C1E;--surface:#2C2C2E;--label:#fff;--label2:rgba(235,235,245,.7);--sep:rgba(84,84,88,.6);--link:#3F9BFF}}
+  :root[data-theme="dark"]{--bg:#1C1C1E;--surface:#2C2C2E;--label:#fff;--label2:rgba(235,235,245,.7);--sep:rgba(84,84,88,.6);--link:#3F9BFF}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--label)}
+  body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+  main{max-width:680px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 32px)}
+  .back{display:inline-block;margin:4px 0 14px;color:var(--link);text-decoration:none;font-weight:600}
+  h1{font-size:30px;line-height:1.15;letter-spacing:-.5px;margin:0 0 6px}
+  h2{font-size:20px;letter-spacing:-.3px;margin:28px 0 8px}
+  p,li{color:var(--label)}
+  .muted{color:var(--label2);font-size:14px}
+  section{background:var(--surface);border-radius:18px;padding:4px 18px 14px;margin:14px 0}
+  ul{padding-left:20px;margin:6px 0}
+  a{color:var(--link)}
+  hr{border:0;border-top:1px solid var(--sep);margin:32px 0}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">‹ Все игры</a>
+  <h1>Конфиденциальность и поддержка</h1>
+  <p class="muted">Сборник игр для двоих dvoeplay (в App Store — DVOEPLAY GAMES). Обновлено 24 ноября 2026.</p>
+
+  <section id="support">
+    <h2>Поддержка</h2>
+    <p>Нашли ошибку, есть вопрос или идея — пишите: <a href="mailto:dvoeplay@gmail.com">dvoeplay@gmail.com</a>. Отвечаем на русском и английском.</p>
+    <p>Разработчик и продавец: Individual Entrepreneur Karl Shott (индивидуальный предприниматель, Грузия, идентификационный номер 345868545).</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Какие данные мы собираем</h2>
+    <p>Почти никаких. В сборнике нет регистрации, рекламы, аналитики и отслеживания, мы не продаём и не передаём данные третьим лицам.</p>
+    <ul>
+      <li><b>На вашем телефоне.</b> Статистика партий, имена игроков, тема, звук и прогресс хранятся только в памяти браузера или приложения на этом устройстве. Мы их не видим. Стереть их можно сбросом статистики в приложении или удалением приложения.</li>
+      <li><b>Игра по сети.</b> Чтобы два телефона играли вместе, на наш сервер передаются код комнаты, ходы партии и имя игрока, если вы его указали (до 12 символов). Имя видит только соперник, которому вы дали код. Эти данные не связаны с вашей личностью, не используются для рекламы и считаются устаревшими через 3 часа после последнего хода, после чего комната удаляется или перезаписывается.</li>
+      <li><b>Сервер.</b> Комнаты работают на платформе Netlify. Как любой веб-сервер, она может кратко хранить технические журналы (например, IP-адрес) для защиты от сбоев и злоупотреблений.</li>
+    </ul>
+    <h2>Дети</h2>
+    <p>Игры подходят для любого возраста. Мы сознательно не собираем личные данные детей и взрослых.</p>
+    <h2>Изменения и вопросы</h2>
+    <p>Если политика изменится, новая версия появится на этой странице. Вопросы о данных — на <a href="mailto:dvoeplay@gmail.com">dvoeplay@gmail.com</a>.</p>
+  </section>
+
+  <hr>
+
+  <section lang="en">
+    <h2>Privacy policy (English)</h2>
+    <p>dvoeplay (DVOEPLAY GAMES on the App Store) is a collection of two-player games by Individual Entrepreneur Karl Shott (Georgia, ID 345868545). Contact: <a href="mailto:dvoeplay@gmail.com">dvoeplay@gmail.com</a>.</p>
+    <ul>
+      <li>No accounts, ads, analytics or tracking. We do not sell or share data.</li>
+      <li>Game statistics, player names and settings are stored only on your device.</li>
+      <li>Online play sends the room code, game moves and an optional player name (up to 12 characters) to our server so two phones can play together. The name is shown only to the opponent you share the code with. This data is not linked to your identity and expires 3 hours after the last move.</li>
+      <li>Rooms run on Netlify, which may keep short-lived technical logs (such as IP addresses) for security.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

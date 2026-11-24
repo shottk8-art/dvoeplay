@@ -4,7 +4,7 @@ import WebKit
 /// Сборник на весь экран: страницы из папки site (копия public/, ios/build.py) по адресу dvoeplay-app://local/…
 /// Своя схема, а не file://, — чтобы страницы были одним сайтом: общая память dvoeplay:v1 в localStorage, переходы
 /// между играми и относительный адрес сервера /api/…, который приложение пересылает на сайт сборника (сетевая игра).
-final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDelegate {
+final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKScriptMessageHandler {
     static let scheme = "dvoeplay-app"
     private var web: WKWebView!
     private let site = SiteHandler()
@@ -19,6 +19,12 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
         config.allowsInlineMediaPlayback = true
         config.mediaTypesRequiringUserActionForPlayback = []
         config.dataDetectorTypes = []
+        // вибрация: в Safari на iPhone navigator.vibrate нет, поэтому игры молчали. Здесь он есть и ведёт
+        // в тактильный отклик iPhone (FX.buzz в играх зовёт его с числом-силой или узором успеха/ошибки)
+        config.userContentController.add(WeakHandler(self), name: "dvoe")
+        config.userContentController.addUserScript(WKUserScript(source: """
+            navigator.vibrate=function(p){ try{ webkit.messageHandlers.dvoe.postMessage({t:'haptic',v:p}); }catch(e){} return true; };
+            """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #if DEBUG
         // для проверок: код из переменной DVOE_DEBUG_JS выполняется до страницы (например, задаёт память в localStorage).
         // Запуск: SIMCTL_CHILD_DVOE_DEBUG_JS='…' xcrun simctl launch <устройство> ru.dvoeplay.games
@@ -46,6 +52,25 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
     override func viewDidLoad() {
         super.viewDidLoad()
         web.load(URLRequest(url: URL(string: "\(Self.scheme)://local/index.html")!))
+    }
+
+    // MARK: страница → приложение
+
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
+        guard let body = message.body as? [String: Any], body["t"] as? String == "haptic" else { return }
+        haptic(body["v"])
+    }
+
+    /// число — сила касания (как в FX.kindOf: до 6 — лёгкое, до 11 — среднее, больше — сильное);
+    /// узор из нескольких чисел — итог: длинный (5+) — ошибка, короткий — успех
+    private func haptic(_ value: Any?) {
+        if let pattern = value as? [Any], pattern.count > 1 {
+            UINotificationFeedbackGenerator().notificationOccurred(pattern.count >= 5 ? .error : .success)
+            return
+        }
+        let ms = (value as? NSNumber)?.doubleValue ?? ((value as? [Any])?.first as? NSNumber)?.doubleValue ?? 10
+        let style: UIImpactFeedbackGenerator.FeedbackStyle = ms <= 6 ? .light : ms <= 11 ? .medium : .heavy
+        UIImpactFeedbackGenerator(style: style).impactOccurred()
     }
 
     // MARK: ссылки наружу — в Safari, свои страницы — здесь
@@ -183,5 +208,14 @@ final class SiteHandler: NSObject, WKURLSchemeHandler {
         case "wav": return "audio/wav"
         default: return "application/octet-stream"
         }
+    }
+}
+
+/// Обёртка, чтобы WKUserContentController не держал экран сильной ссылкой
+final class WeakHandler: NSObject, WKScriptMessageHandler {
+    weak var target: WKScriptMessageHandler?
+    init(_ target: WKScriptMessageHandler) { self.target = target }
+    func userContentController(_ c: WKUserContentController, didReceive m: WKScriptMessage) {
+        target?.userContentController(c, didReceive: m)
     }
 }

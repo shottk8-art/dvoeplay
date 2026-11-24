@@ -70,6 +70,20 @@ ok('ссылка ведёт в игру', await p.locator('a[href="vzlomshik.htm
 await p.goto(BASE + 'vzlomshik.html'); await wait(500);
 ok('прямой заход теперь пускает', /vzlomshik\.html$/.test(p.url()), p.url());
 
+rep.head('открытие для проверки App Review');
+const rctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+const rp = await rctx.newPage();
+await rp.goto(BASE + 'index.html'); await wait(700);
+await rp.click('#lockTile'); await wait(450);
+const tb = await rp.locator('#lockTitle').boundingBox();
+await rp.mouse.move(tb.x + tb.width / 2, tb.y + tb.height / 2);
+await rp.mouse.down(); await wait(1200); await rp.mouse.up(); await wait(300);
+ok('короткое нажатие на заголовок ничего не открывает', await rp.locator('#lockTile').count() === 1);
+await rp.mouse.down(); await wait(3300); await rp.mouse.up(); await wait(500);
+ok('3 секунды на заголовке шторки — игра открыта', await rp.locator('#lockTile').count() === 0);
+ok('и её видно в плашке «Открыто»', (await rp.textContent('#hero .badge')) === 'Открыто');
+await rctx.close();
+
 ok('ошибок на страницах нет', errors.length === 0, errors);
 await browser.close();
 process.exit(rep.done('Секретная игра'));
