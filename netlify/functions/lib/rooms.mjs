@@ -212,7 +212,10 @@ async function once(store, action, data){
     if (room.seats[0] === false) return bad(410, 'Хозяин комнаты вышел');
     if (room.seats[1] && room.seats[1] !== false && alive(room, 2, at)) return bad(409, 'В комнате уже двое');
     if (data.game && room.game && String(data.game) !== room.game){
-      return bad(409, 'В этой комнате играют в другую игру');
+      /* «5-bukv:*» — та же игра на любом языке словаря: «5-bukv», «5-bukv:en», «5-bukv:es» */
+      const want = String(data.game);
+      const anyLang = want.endsWith(':*') && room.game.split(':')[0] === want.slice(0, -2);
+      if (!anyLang) return bad(409, 'В этой комнате играют в другую игру');
     }
     const token = newToken();
     room.seats[1] = token;

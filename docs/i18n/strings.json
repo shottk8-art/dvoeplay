@@ -1,0 +1,3347 @@
+{
+ "(адаптация)": [
+  "dobble.html"
+ ],
+ ", {} {} в слове": [
+  "5-bukv.html (склейка)"
+ ],
+ ", {} раза": [
+  "viselica.html (склейка)"
+ ],
+ ", если": [
+  "index.html"
+ ],
+ ", есть в коде": [
+  "vzlomshik.html"
+ ],
+ ", не": [
+  "index.html"
+ ],
+ ", не подглядывайте!": [
+  "vzlomshik.html"
+ ],
+ ", раунд": [
+  "net.js"
+ ],
+ ", уходят в руку": [
+  "magnitniy-boy.html"
+ ],
+ "-й вечер подряд": [
+  "index.html"
+ ],
+ ". Ошибок можно сделать": [
+  "viselica.html"
+ ],
+ ". Пересдать?": [
+  "memo-duel.html"
+ ],
+ ". Подробнее": [
+  "index.html"
+ ],
+ "3 игры": [
+  "index.html"
+ ],
+ "4 в ряд": [
+  "dvoeplay.html",
+  "index.html"
+ ],
+ "4 в ряд — dvoeplay": [
+  "dvoeplay.html"
+ ],
+ "4 попытки за ход. Зелёная точка — цифра на месте, жёлтая — есть в коде": [
+  "vzlomshik.html"
+ ],
+ "5 букв": [
+  "5-bukv.html",
+  "index.html"
+ ],
+ "5 букв — dvoeplay": [
+  "5-bukv.html"
+ ],
+ "5 игр": [
+  "index.html"
+ ],
+ ": на месте": [
+  "vzlomshik.html"
+ ],
+ "<button class=\"card\" aria-label=\"Карточка": [
+  "memo-duel.html"
+ ],
+ "<button class=\"t dark locked\" type=\"button\" id=\"lockTile\" aria-label=\"Секретная игра — закрыта, пройдено": [
+  "index.html"
+ ],
+ ">3 игры": [
+  "index.html"
+ ],
+ ">5 игр": [
+  "index.html"
+ ],
+ ">Выбрать самим": [
+  "index.html"
+ ],
+ ">Случайно": [
+  "index.html"
+ ],
+ "[net] пересборка ПОДТВЕРЖДЕНА: сервер": [
+  "net.js"
+ ],
+ "[net] пересборка ПОДТВЕРЖДЕНА: сервер {}, раунд {}": [
+  "net.js (склейка)"
+ ],
+ "[net] пересборка раунда: у нас": [
+  "net.js"
+ ],
+ "[net] пересборка раунда: у нас {} ходов, у игры {}": [
+  "net.js (склейка)"
+ ],
+ "[net] ход отвергнут сервером:": [
+  "net.js"
+ ],
+ "[net] ход отвергнут сервером: {}": [
+  "net.js (склейка)"
+ ],
+ "dvoeplay — 4 в ряд": [
+  "dvoeplay.html"
+ ],
+ "dvoeplay — игры для двоих": [
+  "index.html"
+ ],
+ "placeholder=\"00000\" autocomplete=\"off\" aria-label=\"Код комнаты\">": [
+  "net.js"
+ ],
+ "placeholder=\"Ваше имя\" aria-label=\"Ваше имя\">": [
+  "net.js"
+ ],
+ "{} : {} · всего {} : {}": [
+  "dots-boxes.html (склейка)"
+ ],
+ "{} {} на {}": [
+  "index.html (склейка)"
+ ],
+ "{} {} подряд": [
+  "index.html (склейка)"
+ ],
+ "{} {} фант": [
+  "index.html (склейка)"
+ ],
+ "{} · {} · решено {} из {}": [
+  "viselica.html (склейка)"
+ ],
+ "{} · счёт {} : {}": [
+  "viselica.html (склейка)"
+ ],
+ "{} выиграли": [
+  "dobble.html (склейка)",
+  "memo-duel.html (склейка)"
+ ],
+ "{} дн. назад": [
+  "index.html (склейка)"
+ ],
+ "{} загадал(а) — слово устояло": [
+  "viselica.html (склейка)"
+ ],
+ "{} загадывают слово": [
+  "viselica.html (склейка)"
+ ],
+ "{} загадывают слово из 4–6 букв. 30 секунд.": [
+  "viselica.html (склейка)"
+ ],
+ "{} задают код": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} задают код. {}, не подглядывайте!": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} задаёт код": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} и {}": [
+  "index.html (склейка)"
+ ],
+ "{} из {}": [
+  "index.html (склейка)"
+ ],
+ "{} магнит": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "{} магнита": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "{} магнитов": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "{} нед. назад": [
+  "index.html (склейка)"
+ ],
+ "{} отгадал(а) слово": [
+  "viselica.html (склейка)"
+ ],
+ "{} отгадали слово": [
+  "viselica.html (склейка)"
+ ],
+ "{} отгадывают слово из": [
+  "viselica.html (склейка)"
+ ],
+ "{} открыт": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} открыт за {} {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} парт.": [
+  "index.html (склейка)"
+ ],
+ "{} победа": [
+  "memo-duel.html (склейка)"
+ ],
+ "{} подбирает код к вашему замку{}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "{} продолжает ход": [
+  "dots-boxes.html (склейка)"
+ ],
+ "{} раунд": [
+  "tour.js (склейка)"
+ ],
+ "{} фишка, осталось {}": [
+  "matreshka.html (склейка)"
+ ],
+ "{} ход": [
+  "memo-duel.html (склейка)"
+ ],
+ "{} ходят": [
+  "dvoeplay.html (склейка)"
+ ],
+ "{} — {} соперник": [
+  "memo-duel.html (склейка)"
+ ],
+ "{}-й вечер подряд": [
+  "index.html (склейка)"
+ ],
+ "{}{} {}. Ошибок можно сделать {}.": [
+  "viselica.html (склейка)"
+ ],
+ "{}Очков {} : {}": [
+  "dobble.html (склейка)"
+ ],
+ "{}Побед {} : {}": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "{}Сумма {} : {} · побед {} : {}": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "{}Счёт {} : {}": [
+  "5-bukv.html (склейка)",
+  "dots-boxes.html (склейка)",
+  "dvoeplay.html (склейка)",
+  "magnitniy-boy.html (склейка)",
+  "matreshka.html (склейка)",
+  "memo-duel.html (склейка)",
+  "viselica.html (склейка)",
+  "vzlomshik.html (склейка)"
+ ],
+ "«Сложно» во всех играх ·": [
+  "index.html"
+ ],
+ "· всего": [
+  "dots-boxes.html"
+ ],
+ "· красные : жёлтые": [
+  "index.html"
+ ],
+ "· ничьих": [
+  "index.html"
+ ],
+ "· ничьих {}": [
+  "index.html (склейка)"
+ ],
+ "· побед": [
+  "zahlopni-yaschik.html"
+ ],
+ "· последний шанс": [
+  "vzlomshik.html"
+ ],
+ "· решено": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "· с решающей": [
+  "index.html"
+ ],
+ "· счёт": [
+  "5-bukv.html",
+  "viselica.html",
+  "vzlomshik.html"
+ ],
+ "· угадано": [
+  "index.html"
+ ],
+ "· угадано {}": [
+  "index.html (склейка)"
+ ],
+ "», код комнаты": [
+  "net.js"
+ ],
+ "А это ждало бы:": [
+  "index.html"
+ ],
+ "Без повторов букв, 6 попыток": [
+  "5-bukv.html"
+ ],
+ "Большая": [
+  "matreshka.html"
+ ],
+ "Большая кроет меньшую": [
+  "index.html"
+ ],
+ "Большая фишка накрывает маленькую — три в ряд": [
+  "matreshka.html"
+ ],
+ "Большая фишка накрывает меньшую": [
+  "index.html"
+ ],
+ "Больше нечего закрыть — партия окончена": [
+  "zahlopni-yaschik.html"
+ ],
+ "Бросить": [
+  "zahlopni-yaschik.html"
+ ],
+ "Бросить кубики": [
+  "zahlopni-yaschik.html"
+ ],
+ "Буква": [
+  "viselica.html"
+ ],
+ "Буква {} есть в слове{}.": [
+  "viselica.html (склейка)"
+ ],
+ "Буквы": [
+  "viselica.html"
+ ],
+ "Буквы {} нет. Осталось ошибок: {}.": [
+  "viselica.html (склейка)"
+ ],
+ "Буквы могут повторяться, 5 попыток": [
+  "5-bukv.html"
+ ],
+ "Было:": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Было: {} · решено {} из {}": [
+  "5-bukv.html (склейка)",
+  "viselica.html (склейка)"
+ ],
+ "Быстрая виселица": [
+  "index.html",
+  "viselica.html"
+ ],
+ "Быстрая виселица — dvoeplay": [
+  "viselica.html"
+ ],
+ "В меню": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "Вас нет в этой комнате": [
+  "net.js"
+ ],
+ "Ваш": [
+  "memo-duel.html"
+ ],
+ "Ваш замок": [
+  "vzlomshik.html"
+ ],
+ "Ваш ход": [
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "memo-duel.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ваш ход ·": [
+  "viselica.html"
+ ],
+ "Ваш ход — бросьте кубики": [
+  "zahlopni-yaschik.html"
+ ],
+ "Ваш ход — введите слово": [
+  "5-bukv.html"
+ ],
+ "Ваш ход — выберите фишку": [
+  "matreshka.html"
+ ],
+ "Ваш ход — выберите фишку в руке или на поле": [
+  "matreshka.html"
+ ],
+ "Ваш ход — проведите линию": [
+  "dots-boxes.html"
+ ],
+ "Ваш ход — проведите линию между точками": [
+  "dots-boxes.html"
+ ],
+ "Ваш ход.": [
+  "5-bukv.html"
+ ],
+ "Ваше слово устояло": [
+  "viselica.html"
+ ],
+ "Введите любое слово из пяти букв и нажмите ✓": [
+  "5-bukv.html"
+ ],
+ "Введите пять цифр из комнаты соперника": [
+  "net.js"
+ ],
+ "Ввод": [
+  "5-bukv.html"
+ ],
+ "Ввод загаданного слова": [
+  "viselica.html"
+ ],
+ "Вдвоём": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ведите пальцем — кольцо покажет поле магнита": [
+  "magnitniy-boy.html"
+ ],
+ "Взломщик кода": [
+  "index.html",
+  "vzlomshik.html"
+ ],
+ "Взломщик кода — dvoeplay": [
+  "vzlomshik.html"
+ ],
+ "Виселица": [
+  "viselica.html"
+ ],
+ "Виселица — dvoeplay": [
+  "viselica.html"
+ ],
+ "Войти": [
+  "net.js"
+ ],
+ "Все десять": [
+  "index.html"
+ ],
+ "Все десять выложены, счёт": [
+  "magnitniy-boy.html"
+ ],
+ "Все десять выложены, счёт {}:{}": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "Все десять — вдвоём на одном телефоне, против ИИ или по сети, на двух телефонах": [
+  "index.html"
+ ],
+ "Все игры": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Всего партий:": [
+  "index.html"
+ ],
+ "Всего партий: {} · красные : жёлтые": [
+  "index.html (склейка)"
+ ],
+ "Второй": [
+  "tour.js"
+ ],
+ "Входим…": [
+  "net.js"
+ ],
+ "Вы": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Вы {}": [
+  "5-bukv.html (склейка)",
+  "dobble.html (склейка)",
+  "dots-boxes.html (склейка)",
+  "dvoeplay.html (склейка)",
+  "magnitniy-boy.html (склейка)",
+  "matreshka.html (склейка)",
+  "memo-duel.html (склейка)",
+  "viselica.html (склейка)",
+  "vzlomshik.html (склейка)",
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Вы взломали замок": [
+  "vzlomshik.html"
+ ],
+ "Вы взломали замок ИИ": [
+  "vzlomshik.html"
+ ],
+ "Вы выиграли": [
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Вы отгадали слово": [
+  "viselica.html"
+ ],
+ "Вы угадали": [
+  "5-bukv.html"
+ ],
+ "Выберите фишку и поставьте её на поле": [
+  "matreshka.html"
+ ],
+ "Выберите хотя бы две игры": [
+  "index.html"
+ ],
+ "Выбрать самим": [
+  "index.html"
+ ],
+ "Выиграйте на «Сложно»": [
+  "index.html"
+ ],
+ "Выиграл ИИ": [
+  "dvoeplay.html"
+ ],
+ "Выиграл соперник": [
+  "dvoeplay.html"
+ ],
+ "Выложи все десять магнитов, не дав им слипнуться": [
+  "magnitniy-boy.html"
+ ],
+ "Выпало": [
+  "zahlopni-yaschik.html"
+ ],
+ "Выпало {}": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Готово": [
+  "index.html"
+ ],
+ "Дальше — фанты": [
+  "index.html"
+ ],
+ "Дальше:": [
+  "tour.js"
+ ],
+ "Дальше: {}": [
+  "tour.js (склейка)"
+ ],
+ "Два промаха подряд — кубики подыгрывают": [
+  "zahlopni-yaschik.html"
+ ],
+ "Десять игр для двоих — на одном телефоне и по сети: 4 в ряд, Матрёшка, Доббль, 5 букв, Взломщик кода и другие. Бесплатно, без регистрации.": [
+  "index.html"
+ ],
+ "Диск": [
+  "vzlomshik.html"
+ ],
+ "Диск {}{}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Для крупных дисков поверните телефон": [
+  "dobble.html"
+ ],
+ "Доббль": [
+  "dobble.html",
+  "index.html"
+ ],
+ "Доббль — dvoeplay": [
+  "dobble.html"
+ ],
+ "Досрочно ·": [
+  "zahlopni-yaschik.html"
+ ],
+ "Друг — когда играете на одном телефоне": [
+  "index.html"
+ ],
+ "Другие соперники": [
+  "index.html"
+ ],
+ "Другой фант": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ещё раз": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "Ждём соперника": [
+  "net.js"
+ ],
+ "Ждём соперника…": [
+  "net.js",
+  "vzlomshik.html"
+ ],
+ "Ждём, пока соперник запрёт свой замок": [
+  "vzlomshik.html"
+ ],
+ "Жёлтая — буква есть в слове, но в другом месте": [
+  "5-bukv.html"
+ ],
+ "Жёлтые": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "tour.js",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Жёлтых": [
+  "memo-duel.html"
+ ],
+ "За": [
+  "5-bukv.html",
+  "vzlomshik.html"
+ ],
+ "За 3 из 6": [
+  "5-bukv.html"
+ ],
+ "За {} {} · счёт {} : {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "За {}{} из {} · решено {} из {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Загадайте слово": [
+  "viselica.html"
+ ],
+ "Загадайте слово за 30 секунд и отгадывайте": [
+  "index.html"
+ ],
+ "Загадайте слово за 30 секунд — соперник отгадывает. Игра для двоих: на одном телефоне или по сети.": [
+  "viselica.html"
+ ],
+ "Загадайте слово из 4–6 букв. 30 секунд.": [
+  "viselica.html"
+ ],
+ "Загаданное слово": [
+  "viselica.html"
+ ],
+ "Загадано новое слово из 5 букв.": [
+  "5-bukv.html"
+ ],
+ "Загадано общее слово.": [
+  "5-bukv.html"
+ ],
+ "Загадано общее слово. {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Загадано общее слово. Первыми ходят": [
+  "5-bukv.html"
+ ],
+ "Загадано общее слово. Первыми ходят {}.": [
+  "5-bukv.html (склейка)"
+ ],
+ "Загадано слово из": [
+  "viselica.html"
+ ],
+ "Загадать слово": [
+  "viselica.html"
+ ],
+ "Задайте код и заприте замок": [
+  "vzlomshik.html"
+ ],
+ "Задайте код — его будет взламывать ИИ": [
+  "vzlomshik.html"
+ ],
+ "Закройте цифры на кубик": [
+  "zahlopni-yaschik.html"
+ ],
+ "Закройте цифры на сумму кубиков": [
+  "zahlopni-yaschik.html"
+ ],
+ "Закрывайте числа": [
+  "index.html"
+ ],
+ "Закрывайте числа суммой броска — ящик один на двоих": [
+  "index.html"
+ ],
+ "Закрывайте числа суммой броска — ящик один на двоих. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "zahlopni-yaschik.html"
+ ],
+ "Замкните квадрат": [
+  "index.html"
+ ],
+ "Замкнули квадрат — забирайте его и ходите снова": [
+  "dots-boxes.html"
+ ],
+ "Замкнули квадрат — ходите ещё раз": [
+  "index.html"
+ ],
+ "Замкнули квадрат — ходите ещё раз. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "dots-boxes.html"
+ ],
+ "Замок": [
+  "vzlomshik.html"
+ ],
+ "Замок {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Замок ·": [
+  "vzlomshik.html"
+ ],
+ "Замок · {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Замок ИИ": [
+  "vzlomshik.html"
+ ],
+ "Замок заперт": [
+  "vzlomshik.html"
+ ],
+ "Замок открыт": [
+  "vzlomshik.html"
+ ],
+ "Замок открыт!": [
+  "vzlomshik.html"
+ ],
+ "Замок соперника": [
+  "vzlomshik.html"
+ ],
+ "Замок соперника — на его телефоне": [
+  "vzlomshik.html"
+ ],
+ "Заново": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "Запереть замок": [
+  "vzlomshik.html"
+ ],
+ "Захлопни ящик": [
+  "index.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Захлопни ящик — dvoeplay": [
+  "zahlopni-yaschik.html"
+ ],
+ "Заходи в «": [
+  "net.js"
+ ],
+ "Заходи в «{}», код комнаты {}": [
+  "net.js (склейка)"
+ ],
+ "Звук": [
+  "index.html"
+ ],
+ "Звук включён": [
+  "index.html"
+ ],
+ "Звук выключен": [
+  "index.html"
+ ],
+ "Зелёная — буква стоит на своём месте": [
+  "5-bukv.html"
+ ],
+ "Зелёный — буква на месте, жёлтый — есть в слове, серый — мимо": [
+  "5-bukv.html"
+ ],
+ "ИИ": [
+  "dobble.html",
+  "dvoeplay.html",
+  "vzlomshik.html"
+ ],
+ "ИИ взломал ваш замок": [
+  "vzlomshik.html"
+ ],
+ "ИИ выиграл": [
+  "dobble.html"
+ ],
+ "ИИ подбирает код…": [
+  "vzlomshik.html"
+ ],
+ "ИИ почти ничего не упускает": [
+  "vzlomshik.html"
+ ],
+ "ИИ путается в подсказках": [
+  "vzlomshik.html"
+ ],
+ "Игра по сети": [
+  "net.js"
+ ],
+ "Играть": [
+  "index.html"
+ ],
+ "Играть снова": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "matreshka.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Игровое поле, 7 столбцов на 6 строк": [
+  "dvoeplay.html"
+ ],
+ "Игры": [
+  "index.html"
+ ],
+ "Игры для двоих": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Иллюстрации:": [
+  "dobble.html"
+ ],
+ "Имена игроков": [
+  "index.html"
+ ],
+ "История партий хранится только на этом устройстве": [
+  "index.html"
+ ],
+ "Итоги и фант": [
+  "index.html",
+  "tour.js"
+ ],
+ "Их откроют только в конце — проигравшему": [
+  "index.html"
+ ],
+ "КОТ": [
+  "index.html"
+ ],
+ "Каждая неверная буква дорисовывает часть фигуры": [
+  "viselica.html"
+ ],
+ "Каждый запирает свой замок, взламываете по очереди": [
+  "vzlomshik.html"
+ ],
+ "Карта:": [
+  "dobble.html"
+ ],
+ "Карта: {}": [
+  "dobble.html (склейка)"
+ ],
+ "Карточка": [
+  "memo-duel.html"
+ ],
+ "Кладёт куда придётся": [
+  "magnitniy-boy.html"
+ ],
+ "Клетка": [
+  "matreshka.html"
+ ],
+ "Клетка {}{}": [
+  "matreshka.html (склейка)"
+ ],
+ "Код": [
+  "vzlomshik.html"
+ ],
+ "Код {}: на месте {}, есть в коде {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Код задают": [
+  "vzlomshik.html"
+ ],
+ "Код задают {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Код комнаты": [
+  "net.js"
+ ],
+ "Комната закрылась": [
+  "net.js"
+ ],
+ "Конфиденциальность и поддержка": [
+  "index.html"
+ ],
+ "Коснитесь столбца, чтобы бросить фишку": [
+  "dvoeplay.html"
+ ],
+ "Красные": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "tour.js",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Красные загадывают слово": [
+  "viselica.html"
+ ],
+ "Красных": [
+  "memo-duel.html"
+ ],
+ "Крестики-нолики, где большая фишка накрывает меньшую. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "matreshka.html"
+ ],
+ "Крутите диски и жмите «Проверить код». За ход —": [
+  "vzlomshik.html"
+ ],
+ "Крутите диски и жмите «Проверить код». За ход — {} попытки": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Крутите диски пальцем вверх и вниз или касайтесь их": [
+  "vzlomshik.html"
+ ],
+ "Кто кого": [
+  "index.html"
+ ],
+ "Кто кого:": [
+  "index.html"
+ ],
+ "Кто кого: {} {}, {} {}. {}. Подробнее": [
+  "index.html (склейка)"
+ ],
+ "Кто первый найдёт": [
+  "index.html"
+ ],
+ "Кубики катятся…": [
+  "zahlopni-yaschik.html"
+ ],
+ "Куда переставить фишку?": [
+  "matreshka.html"
+ ],
+ "Куда поставить фишку?": [
+  "matreshka.html"
+ ],
+ "Легко": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Любимая": [
+  "index.html"
+ ],
+ "Магнитная арена": [
+  "magnitniy-boy.html"
+ ],
+ "Магнитный бой": [
+  "index.html",
+  "magnitniy-boy.html"
+ ],
+ "Магнитный бой — dvoeplay": [
+  "magnitniy-boy.html"
+ ],
+ "Малая": [
+  "matreshka.html"
+ ],
+ "Матрёшка": [
+  "index.html",
+  "matreshka.html"
+ ],
+ "Матрёшка — dvoeplay": [
+  "matreshka.html"
+ ],
+ "Мемо-дуэль": [
+  "index.html",
+  "memo-duel.html"
+ ],
+ "Мемо-дуэль — dvoeplay": [
+  "memo-duel.html"
+ ],
+ "Меню": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Мимо — секунда штрафа": [
+  "dobble.html"
+ ],
+ "Мимо. Каждая ошибка дорисовывает часть фигуры": [
+  "viselica.html"
+ ],
+ "Мини-турнир": [
+  "index.html"
+ ],
+ "На двух дисках один общий предмет. Найдите его и нажмите на своём диске раньше соперника — получите очко": [
+  "dobble.html"
+ ],
+ "На двух телефонах, по коду комнаты": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "zahlopni-yaschik.html"
+ ],
+ "На одном телефоне, по очереди": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Наберите слово из 4–6 букв и нажмите ✓": [
+  "viselica.html"
+ ],
+ "Нажимайте буквы — верные встанут в слово": [
+  "viselica.html"
+ ],
+ "Нажимайте игры в том порядке, в каком будете играть. Нужно хотя бы две": [
+  "index.html"
+ ],
+ "Назад": [
+  "net.js"
+ ],
+ "Назад к играм": [
+  "index.html"
+ ],
+ "Назовите код сопернику или отправьте ссылку": [
+  "net.js"
+ ],
+ "Найдите общий предмет на двух дисках": [
+  "dobble.html"
+ ],
+ "Например, Аня": [
+  "index.html"
+ ],
+ "Например, Карл": [
+  "index.html"
+ ],
+ "Например: моет посуду всю неделю": [
+  "index.html"
+ ],
+ "Находите пары по памяти и ходите снова": [
+  "index.html"
+ ],
+ "Находите пары по памяти и ходите снова. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "memo-duel.html"
+ ],
+ "Начать заново": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "matreshka.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Начать турнир": [
+  "index.html"
+ ],
+ "Начать:": [
+  "index.html"
+ ],
+ "Не получилось войти": [
+  "net.js"
+ ],
+ "Не получилось создать комнату": [
+  "net.js"
+ ],
+ "Не успели — слово выбрала игра": [
+  "viselica.html"
+ ],
+ "Несколько игр подряд на одном телефоне. Проигравший выполняет фант, который втайне придумал соперник": [
+  "index.html"
+ ],
+ "Несколько игр подряд, а проигравшему — фант от соперника": [
+  "index.html"
+ ],
+ "Нет связи с сервером": [
+  "net.js"
+ ],
+ "Ничья": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Новое": [
+  "index.html"
+ ],
+ "Новый турнир": [
+  "index.html"
+ ],
+ "Нужно пять букв": [
+  "5-bukv.html"
+ ],
+ "Нужно хотя бы четыре буквы": [
+  "viselica.html"
+ ],
+ "Нужны пять цифр": [
+  "net.js"
+ ],
+ "Оба замка открыты за": [
+  "vzlomshik.html"
+ ],
+ "Оба замка открыты за {} {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Оба замка открыты за {} {} · счёт {} : {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Оба фанта спрятаны": [
+  "index.html"
+ ],
+ "Обнулить счёт": [
+  "index.html"
+ ],
+ "Один загадывает за 30 секунд, второй отгадывает": [
+  "viselica.html"
+ ],
+ "Один загадывает, второй отгадывает — на двух телефонах": [
+  "viselica.html"
+ ],
+ "Один создаёт комнату, второй входит по коду": [
+  "net.js"
+ ],
+ "Остались только 1 и 2 — бросается один кубик": [
+  "zahlopni-yaschik.html"
+ ],
+ "Отгадайте слово из 5 букв": [
+  "5-bukv.html"
+ ],
+ "Отгадайте слово на «Сложно»": [
+  "index.html"
+ ],
+ "Отгадывает соперник ·": [
+  "viselica.html"
+ ],
+ "Отгадывайте слово из": [
+  "viselica.html"
+ ],
+ "Отгадывают": [
+  "viselica.html"
+ ],
+ "Отгадывают {} · {}": [
+  "viselica.html (склейка)"
+ ],
+ "Открывайте по две карточки: угадали пару — забираете и ходите снова": [
+  "memo-duel.html"
+ ],
+ "Открыто": [
+  "index.html"
+ ],
+ "Открыто {} из {}": [
+  "index.html (склейка)"
+ ],
+ "Открыть фант": [
+  "index.html"
+ ],
+ "Отмена": [
+  "net.js"
+ ],
+ "Отыграться уже нечем — партия окончена": [
+  "zahlopni-yaschik.html"
+ ],
+ "Очков": [
+  "dobble.html"
+ ],
+ "Очков {}": [
+  "dobble.html (склейка)"
+ ],
+ "Очков {} — {} соперник": [
+  "dobble.html (склейка)"
+ ],
+ "Пара у соперника": [
+  "memo-duel.html"
+ ],
+ "Пара!": [
+  "memo-duel.html"
+ ],
+ "Пара! {} ход снова": [
+  "memo-duel.html (склейка)"
+ ],
+ "Пара! Ходите снова": [
+  "memo-duel.html"
+ ],
+ "Пары по памяти": [
+  "index.html"
+ ],
+ "Первым ходит соперник.": [
+  "5-bukv.html"
+ ],
+ "Перемешать": [
+  "index.html"
+ ],
+ "Пишет": [
+  "index.html"
+ ],
+ "Пишут": [
+  "index.html"
+ ],
+ "По сети": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "По сети ·": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "По сети имя соперника придёт из его телефона": [
+  "index.html"
+ ],
+ "Побед": [
+  "zahlopni-yaschik.html"
+ ],
+ "Победа": [
+  "dobble.html",
+  "index.html"
+ ],
+ "Победа:": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Победа: {}": [
+  "5-bukv.html (склейка)",
+  "dobble.html (склейка)",
+  "dots-boxes.html (склейка)",
+  "dvoeplay.html (склейка)",
+  "index.html (склейка)",
+  "magnitniy-boy.html (склейка)",
+  "matreshka.html (склейка)",
+  "memo-duel.html (склейка)",
+  "vzlomshik.html (склейка)",
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Победили": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Победили {}": [
+  "5-bukv.html (склейка)",
+  "dots-boxes.html (склейка)",
+  "dvoeplay.html (склейка)",
+  "index.html (склейка)",
+  "magnitniy-boy.html (склейка)",
+  "matreshka.html (склейка)",
+  "vzlomshik.html (склейка)",
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Поверните телефон": [
+  "dobble.html"
+ ],
+ "Подберите код велозамка соперника — 4 попытки за ход": [
+  "index.html"
+ ],
+ "Подберите код велозамка соперника — четыре попытки за ход. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "vzlomshik.html"
+ ],
+ "Подберите код замка": [
+  "index.html"
+ ],
+ "Поделиться ссылкой": [
+  "net.js"
+ ],
+ "Подписать имена": [
+  "index.html"
+ ],
+ "Подсказать": [
+  "index.html"
+ ],
+ "Подставятся в табло, итоги и фанты — во всех играх": [
+  "index.html"
+ ],
+ "Поиск завершён": [
+  "dobble.html"
+ ],
+ "Пока пусто.": [
+  "index.html"
+ ],
+ "Показать второй фант — он не пригодился": [
+  "index.html"
+ ],
+ "Показать итог": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "matreshka.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Покрутите диски и заприте замок своим кодом": [
+  "vzlomshik.html"
+ ],
+ "Поле для угадывания слова": [
+  "5-bukv.html"
+ ],
+ "Поле заполнено, победителя нет": [
+  "dvoeplay.html"
+ ],
+ "Поле три на три": [
+  "matreshka.html"
+ ],
+ "Помнит каждую открытую карточку": [
+  "memo-duel.html"
+ ],
+ "Понятно": [
+  "index.html"
+ ],
+ "Популярная": [
+  "index.html"
+ ],
+ "Попытка": [
+  "5-bukv.html",
+  "vzlomshik.html"
+ ],
+ "Попытка {} из {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Попытка {}{} из {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Попытка {}{}: {} {} на месте": [
+  "5-bukv.html (склейка)"
+ ],
+ "Попытки": [
+  "vzlomshik.html"
+ ],
+ "Попыток пока нет": [
+  "vzlomshik.html"
+ ],
+ "Поражение": [
+  "dobble.html"
+ ],
+ "Поровну": [
+  "index.html"
+ ],
+ "Поровну — всё решит ещё одна игра": [
+  "tour.js"
+ ],
+ "Поровну,": [
+  "dobble.html",
+  "memo-duel.html"
+ ],
+ "Поровну, {}": [
+  "dobble.html (склейка)"
+ ],
+ "Поровну, {}. Пересдать?": [
+  "memo-duel.html (склейка)"
+ ],
+ "Последний шанс ·": [
+  "vzlomshik.html"
+ ],
+ "Последний шанс · {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Последний шанс.": [
+  "vzlomshik.html"
+ ],
+ "Последний шанс:": [
+  "vzlomshik.html"
+ ],
+ "Последний шанс: {} попытки, чтобы догнать": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Посмотреть поле": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "matreshka.html",
+  "viselica.html"
+ ],
+ "Посмотреть попытки": [
+  "vzlomshik.html"
+ ],
+ "Посмотреть ящик": [
+  "zahlopni-yaschik.html"
+ ],
+ "Прервать турнир": [
+  "index.html"
+ ],
+ "Приготовьтесь": [
+  "dobble.html"
+ ],
+ "Проверить код": [
+  "vzlomshik.html"
+ ],
+ "Провести линию": [
+  "dots-boxes.html"
+ ],
+ "Продолжить": [
+  "index.html"
+ ],
+ "Продолжить:": [
+  "index.html"
+ ],
+ "Пройдено на «Сложно»": [
+  "index.html"
+ ],
+ "Промах:": [
+  "zahlopni-yaschik.html"
+ ],
+ "Промах: {} нечем закрыть": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Раунд": [
+  "tour.js"
+ ],
+ "Раунд {} из {} — теперь роли меняются": [
+  "tour.js (склейка)"
+ ],
+ "Решающая:": [
+  "tour.js"
+ ],
+ "Решающая: {}": [
+  "tour.js (склейка)"
+ ],
+ "Решено": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Решено {} из {}": [
+  "5-bukv.html (склейка)",
+  "viselica.html (склейка)"
+ ],
+ "Рука пуста — переставьте фишку на поле": [
+  "matreshka.html"
+ ],
+ "С первой попытки!": [
+  "vzlomshik.html"
+ ],
+ "С чего начать": [
+  "index.html"
+ ],
+ "СЛОВО": [
+  "index.html"
+ ],
+ "Сбросить статистику": [
+  "index.html"
+ ],
+ "Светлая тема": [
+  "index.html"
+ ],
+ "Светлая тема, включить тёмную": [
+  "index.html"
+ ],
+ "Свободно — магнит останется на арене": [
+  "magnitniy-boy.html"
+ ],
+ "Секретная игра": [
+  "index.html"
+ ],
+ "Секретная игра открыта": [
+  "index.html"
+ ],
+ "Секретная игра — закрыта, пройдено из": [
+  "index.html"
+ ],
+ "Серая — такой буквы в слове нет": [
+  "5-bukv.html"
+ ],
+ "Сетевая игра на этом адресе не работает": [
+  "net.js"
+ ],
+ "Следующий": [
+  "tour.js"
+ ],
+ "Слиплись": [
+  "magnitniy-boy.html"
+ ],
+ "Слиплись {}, уходят в руку": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "Слипнется, заберёте": [
+  "magnitniy-boy.html"
+ ],
+ "Слипнется, заберёте {}": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "Слово из 4–5 букв, 7 ошибок": [
+  "viselica.html"
+ ],
+ "Слово из 4–6 букв, потом ✓": [
+  "viselica.html"
+ ],
+ "Слово из 6 букв, 5 ошибок": [
+  "viselica.html"
+ ],
+ "Слово на время": [
+  "index.html"
+ ],
+ "Слово не угадано": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Слово открыто": [
+  "viselica.html"
+ ],
+ "Слово появится, когда соперник его загадает": [
+  "viselica.html"
+ ],
+ "Слово соперника устояло": [
+  "viselica.html"
+ ],
+ "Слово угадано!": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Слово устояло": [
+  "viselica.html"
+ ],
+ "Слово:": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Слово: {}": [
+  "viselica.html (склейка)"
+ ],
+ "Слово: {} · счёт {} : {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Сложно": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Случайно": [
+  "index.html"
+ ],
+ "Случайный код": [
+  "vzlomshik.html"
+ ],
+ "Собери четыре фишки подряд раньше соперника": [
+  "dvoeplay.html"
+ ],
+ "Соберите четыре фишки в ряд": [
+  "index.html"
+ ],
+ "Соберите четыре фишки в ряд раньше соперника": [
+  "index.html"
+ ],
+ "Соберите четыре фишки в ряд раньше соперника. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "dvoeplay.html"
+ ],
+ "Собрать": [
+  "index.html"
+ ],
+ "Совпадение": [
+  "dobble.html"
+ ],
+ "Совпадение {} из {}": [
+  "dobble.html (склейка)"
+ ],
+ "Создать комнату": [
+  "net.js"
+ ],
+ "Создаём…": [
+  "net.js"
+ ],
+ "Соперник": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник бросает кубики": [
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник взломал ваш замок": [
+  "vzlomshik.html"
+ ],
+ "Соперник выбирает место": [
+  "magnitniy-boy.html"
+ ],
+ "Соперник выбирает ход": [
+  "dots-boxes.html",
+  "matreshka.html"
+ ],
+ "Соперник выиграл": [
+  "dobble.html",
+  "dots-boxes.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник вышел из игры": [
+  "net.js"
+ ],
+ "Соперник готов — играем": [
+  "net.js"
+ ],
+ "Соперник загадывает слово": [
+  "viselica.html"
+ ],
+ "Соперник загадывает слово. 30 секунд.": [
+  "viselica.html"
+ ],
+ "Соперник закрывает": [
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник закрывает цифры наугад": [
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник замечает быстро": [
+  "dobble.html"
+ ],
+ "Соперник иногда ошибается": [
+  "dvoeplay.html"
+ ],
+ "Соперник не на связи": [
+  "net.js"
+ ],
+ "Соперник не торопится": [
+  "dobble.html"
+ ],
+ "Соперник не увидит ваш код — он на вашем телефоне": [
+  "vzlomshik.html"
+ ],
+ "Соперник отгадал слово": [
+  "viselica.html"
+ ],
+ "Соперник отгадывает слово из": [
+  "viselica.html"
+ ],
+ "Соперник подбирает код…": [
+  "vzlomshik.html"
+ ],
+ "Соперник подключился": [
+  "net.js"
+ ],
+ "Соперник половину забывает": [
+  "memo-duel.html"
+ ],
+ "Соперник считает партию до конца": [
+  "zahlopni-yaschik.html"
+ ],
+ "Соперник часто не замечает угрозу": [
+  "matreshka.html"
+ ],
+ "Соперник часто открывает вам квадраты": [
+  "dots-boxes.html"
+ ],
+ "Соперник, отвернись!": [
+  "viselica.html"
+ ],
+ "Соперника": [
+  "memo-duel.html"
+ ],
+ "Соперника рядом нет — слово он не увидит": [
+  "viselica.html"
+ ],
+ "Спрятать": [
+  "index.html"
+ ],
+ "Спрятать и передать телефон": [
+  "index.html"
+ ],
+ "Средняя": [
+  "matreshka.html"
+ ],
+ "Ссылка скопирована": [
+  "net.js"
+ ],
+ "Статистика": [
+  "index.html"
+ ],
+ "Сумма": [
+  "zahlopni-yaschik.html"
+ ],
+ "Сумма 45 : 33": [
+  "zahlopni-yaschik.html"
+ ],
+ "Считает ходы на несколько вперёд": [
+  "dots-boxes.html",
+  "matreshka.html"
+ ],
+ "Считает шесть ходов вперёд": [
+  "dvoeplay.html"
+ ],
+ "Считает, сколько места останется вам": [
+  "magnitniy-boy.html"
+ ],
+ "Счёт": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html"
+ ],
+ "Счёт 1 : 0": [
+  "dvoeplay.html",
+  "matreshka.html"
+ ],
+ "Счёт 1:0": [
+  "magnitniy-boy.html"
+ ],
+ "Счёт 9 : 7": [
+  "dots-boxes.html"
+ ],
+ "Счёт {} : {}": [
+  "dvoeplay.html (склейка)"
+ ],
+ "Счёт {}:{} — {} соперник": [
+  "magnitniy-boy.html (склейка)"
+ ],
+ "Счёт обнулён": [
+  "index.html"
+ ],
+ "Счёт с": [
+  "index.html"
+ ],
+ "Счёт с {} · {} {}": [
+  "index.html (склейка)"
+ ],
+ "Сыграйте партию — здесь появится счёт по каждой игре.": [
+  "index.html"
+ ],
+ "Сыграно": [
+  "index.html"
+ ],
+ "Сыграно {} {}": [
+  "index.html (склейка)"
+ ],
+ "Такого слова нет в словаре": [
+  "5-bukv.html"
+ ],
+ "Телефон на столе, экран пополам": [
+  "dobble.html"
+ ],
+ "Тема": [
+  "index.html"
+ ],
+ "Точки и квадраты": [
+  "dots-boxes.html",
+  "index.html"
+ ],
+ "Точки и квадраты — dvoeplay": [
+  "dots-boxes.html"
+ ],
+ "Точно обнулить?": [
+  "index.html"
+ ],
+ "Точно прервать? Фанты пропадут": [
+  "index.html"
+ ],
+ "Точно сбросить?": [
+  "index.html"
+ ],
+ "Третий": [
+  "tour.js"
+ ],
+ "Три в ряд · счёт": [
+  "matreshka.html"
+ ],
+ "Три в ряд · счёт {} : {}": [
+  "matreshka.html (склейка)"
+ ],
+ "Турнир": [
+  "index.html"
+ ],
+ "Турнир {} : {} · {} {}{}": [
+  "index.html (склейка)"
+ ],
+ "Турнир · игра": [
+  "tour.js"
+ ],
+ "Турнир · игра {} из {}": [
+  "tour.js (склейка)"
+ ],
+ "Турнир · решающая игра": [
+  "tour.js"
+ ],
+ "Турнир окончен": [
+  "tour.js"
+ ],
+ "Турнир прерван": [
+  "index.html"
+ ],
+ "Тёмная тема": [
+  "index.html"
+ ],
+ "Тёмная тема, включить светлую": [
+  "index.html"
+ ],
+ "У двух карт всегда один общий символ — найдите его первым. Игра на скорость для двоих: на одном телефоне, по сети или против ИИ.": [
+  "dobble.html"
+ ],
+ "У двух карт всегда один общий символ — найдите первым": [
+  "index.html"
+ ],
+ "У меня есть код": [
+  "net.js"
+ ],
+ "Угадайте слово": [
+  "index.html"
+ ],
+ "Угадайте слово из пяти букв за шесть попыток": [
+  "index.html"
+ ],
+ "Угадайте слово из пяти букв за шесть попыток. Вдвоём — одно слово на двоих: на одном телефоне или по сети.": [
+  "5-bukv.html"
+ ],
+ "Угадал соперник": [
+  "5-bukv.html"
+ ],
+ "Угадал(а)": [
+  "5-bukv.html"
+ ],
+ "Угадал(а) {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Угадали за": [
+  "5-bukv.html"
+ ],
+ "Угадали за {}{} поп. · счёт {} : {}": [
+  "5-bukv.html (склейка)"
+ ],
+ "Удалить букву": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "Фант спрятан. Передайте телефон": [
+  "index.html"
+ ],
+ "Фант, который": [
+  "index.html"
+ ],
+ "Фанты пишутся по очереди и прячутся: их откроют только в конце": [
+  "index.html"
+ ],
+ "Ход": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ход {}": [
+  "magnitniy-boy.html (склейка)",
+  "vzlomshik.html (склейка)"
+ ],
+ "Ход {} — бросьте кубики": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Ход {} — введите слово": [
+  "5-bukv.html (склейка)"
+ ],
+ "Ход {} — выберите фишку": [
+  "matreshka.html (склейка)"
+ ],
+ "Ход {} — проведите линию": [
+  "dots-boxes.html (склейка)"
+ ],
+ "Ход {}.": [
+  "5-bukv.html (склейка)"
+ ],
+ "Ход отменён": [
+  "magnitniy-boy.html"
+ ],
+ "Ход соперника": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ход соперника.": [
+  "5-bukv.html"
+ ],
+ "Ход:": [
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "Ход: {}": [
+  "vzlomshik.html (склейка)",
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Ходит": [
+  "vzlomshik.html"
+ ],
+ "Ходит {}": [
+  "vzlomshik.html (склейка)"
+ ],
+ "Ходит соперник": [
+  "zahlopni-yaschik.html"
+ ],
+ "Ходы кончились · счёт": [
+  "matreshka.html"
+ ],
+ "Ходы кончились · счёт {} : {}": [
+  "matreshka.html (склейка)"
+ ],
+ "Ходят": [
+  "dots-boxes.html",
+  "matreshka.html",
+  "vzlomshik.html"
+ ],
+ "Ходят {}": [
+  "dots-boxes.html (склейка)",
+  "matreshka.html (склейка)",
+  "vzlomshik.html (склейка)"
+ ],
+ "Цифра": [
+  "zahlopni-yaschik.html"
+ ],
+ "Цифра {}{}": [
+  "zahlopni-yaschik.html (склейка)"
+ ],
+ "Четвёртый": [
+  "tour.js"
+ ],
+ "Что это за игра — узнаете, когда во всех остальных играх будет пройден уровень «Сложно»: победа над ИИ, а в «5 буквах» и «Виселице» — отгаданное слово. Пройдено": [
+  "index.html"
+ ],
+ "Что это за игра — узнаете, когда во всех остальных играх будет пройден уровень «Сложно»: победа над ИИ, а в «5 буквах» и «Виселице» — отгаданное слово. Пройдено {} из {}.": [
+  "index.html (склейка)"
+ ],
+ "Шарики слипаются": [
+  "index.html"
+ ],
+ "Шарики-магниты слипаются, когда лежат рядом": [
+  "index.html"
+ ],
+ "Шарики-магниты слипаются, когда лежат рядом. Игра для двоих: на одном телефоне, по сети или против ИИ.": [
+  "magnitniy-boy.html"
+ ],
+ "Эта цифра не подходит под кубики": [
+  "zahlopni-yaschik.html"
+ ],
+ "Этот код уже пробовали": [
+  "vzlomshik.html"
+ ],
+ "Эту сумму нечем закрыть — ход переходит": [
+  "zahlopni-yaschik.html"
+ ],
+ "Ящик захлопнут ·": [
+  "zahlopni-yaschik.html"
+ ],
+ "Ящик захлопнут!": [
+  "zahlopni-yaschik.html"
+ ],
+ "Ящик один на двоих. Играем, пока отстающий может догнать": [
+  "zahlopni-yaschik.html"
+ ],
+ "а": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "августа": [
+  "index.html"
+ ],
+ "апреля": [
+  "index.html"
+ ],
+ "б": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "без ошибок": [
+  "viselica.html"
+ ],
+ "букв": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "буква": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "буквы": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "в": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "в коде": [
+  "vzlomshik.html"
+ ],
+ "в руке": [
+  "magnitniy-boy.html",
+  "matreshka.html"
+ ],
+ "в слове": [
+  "5-bukv.html"
+ ],
+ "ведут": [
+  "index.html"
+ ],
+ "ведёт": [
+  "index.html"
+ ],
+ "ведёте": [
+  "index.html"
+ ],
+ "вечер": [
+  "index.html"
+ ],
+ "вечера": [
+  "index.html"
+ ],
+ "вечеров": [
+  "index.html"
+ ],
+ "вчера": [
+  "index.html"
+ ],
+ "выгуливает собаку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выгуливаете собаку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выгуливают собаку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выиграли": [
+  "dobble.html",
+  "memo-duel.html"
+ ],
+ "выносит мусор": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выносите мусор": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выносят мусор": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "выполнит": [
+  "index.html"
+ ],
+ "выполняет": [
+  "index.html"
+ ],
+ "выполнят": [
+  "index.html"
+ ],
+ "выполняют": [
+  "index.html"
+ ],
+ "г": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "готовит завтрак": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "готовите завтрак": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "готовься": [
+  "index.html"
+ ],
+ "готовьтесь": [
+  "index.html"
+ ],
+ "готовят завтрак": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "д": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "давно": [
+  "index.html"
+ ],
+ "декабря": [
+  "index.html"
+ ],
+ "делает победителю комплимент": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "делаете победителю комплимент": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "делают победителю комплимент": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "дн. назад": [
+  "index.html"
+ ],
+ "друг": [
+  "viselica.html"
+ ],
+ "е": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "если": [
+  "index.html"
+ ],
+ "есть в слове": [
+  "viselica.html"
+ ],
+ "ж": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "жёлтые": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "жёлтых": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "з": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "заваривает чай": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "завариваете чай": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "заваривают чай": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "загадал(а) — слово устояло": [
+  "viselica.html"
+ ],
+ "загадывают слово": [
+  "viselica.html"
+ ],
+ "загадывают слово из 4–6 букв. 30 секунд.": [
+  "viselica.html"
+ ],
+ "загружает посудомойку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "загружаете посудомойку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "загружают посудомойку": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "задают код": [
+  "vzlomshik.html"
+ ],
+ "задают код.": [
+  "vzlomshik.html"
+ ],
+ "задаёт код": [
+  "vzlomshik.html"
+ ],
+ "застилает постель три дня": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "застилаете постель три дня": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "застилают постель три дня": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "и": [
+  "5-bukv.html",
+  "index.html",
+  "viselica.html"
+ ],
+ "игр": [
+  "index.html"
+ ],
+ "игра": [
+  "index.html"
+ ],
+ "игра {}{} из {}": [
+  "index.html (склейка)"
+ ],
+ "игры": [
+  "index.html"
+ ],
+ "идут за мороженым": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "идёт за мороженым": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "идёте за мороженым": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "из": [
+  "5-bukv.html",
+  "dobble.html",
+  "index.html",
+  "tour.js",
+  "viselica.html",
+  "vzlomshik.html"
+ ],
+ "июля": [
+  "index.html"
+ ],
+ "июня": [
+  "index.html"
+ ],
+ "й": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "к": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "квадратов": [
+  "dots-boxes.html"
+ ],
+ "красные": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "красных": [
+  "5-bukv.html",
+  "dots-boxes.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "л": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "лёгкий": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "м": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "магнит": [
+  "magnitniy-boy.html"
+ ],
+ "магнита": [
+  "magnitniy-boy.html"
+ ],
+ "магнитов": [
+  "magnitniy-boy.html"
+ ],
+ "марта": [
+  "index.html"
+ ],
+ "мая": [
+  "index.html"
+ ],
+ "моет пол на кухне": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "моет посуду": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "моете пол на кухне": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "моете посуду": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "молчат целую минуту": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "молчит целую минуту": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "молчите целую минуту": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "моют пол на кухне": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "моют посуду": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "н": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "на": [
+  "index.html"
+ ],
+ "на месте": [
+  "5-bukv.html",
+  "vzlomshik.html"
+ ],
+ "нед. назад": [
+  "index.html"
+ ],
+ "нет. Осталось ошибок:": [
+  "viselica.html"
+ ],
+ "нечем закрыть": [
+  "zahlopni-yaschik.html"
+ ],
+ "ничьих": [
+  "index.html"
+ ],
+ "ничьих {}": [
+  "index.html (склейка)"
+ ],
+ "ничья": [
+  "index.html"
+ ],
+ "ноября": [
+  "index.html"
+ ],
+ "о": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "окончен": [
+  "index.html"
+ ],
+ "октября": [
+  "index.html"
+ ],
+ "осталось": [
+  "viselica.html"
+ ],
+ "осталось {} {}": [
+  "viselica.html (склейка)"
+ ],
+ "отгадал(а) слово": [
+  "viselica.html"
+ ],
+ "отгадали слово": [
+  "viselica.html"
+ ],
+ "отгадывают слово из": [
+  "viselica.html"
+ ],
+ "отжимаетесь десять раз": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "отжимается десять раз": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "отжимаются десять раз": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "открыт": [
+  "vzlomshik.html"
+ ],
+ "открыт за": [
+  "vzlomshik.html"
+ ],
+ "открыто": [
+  "vzlomshik.html"
+ ],
+ "очки": [
+  "viselica.html"
+ ],
+ "ошибка": [
+  "viselica.html"
+ ],
+ "ошибки": [
+  "viselica.html"
+ ],
+ "ошибок": [
+  "viselica.html"
+ ],
+ "п": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "пар": [
+  "memo-duel.html"
+ ],
+ "парт.": [
+  "index.html"
+ ],
+ "партии": [
+  "index.html"
+ ],
+ "партий": [
+  "index.html"
+ ],
+ "партия": [
+  "index.html"
+ ],
+ "побед": [
+  "vzlomshik.html"
+ ],
+ "победа": [
+  "memo-duel.html"
+ ],
+ "подбирает код к вашему замку": [
+  "vzlomshik.html"
+ ],
+ "подглядывай": [
+  "index.html"
+ ],
+ "подглядывайте": [
+  "index.html"
+ ],
+ "подряд": [
+  "index.html"
+ ],
+ "поливает цветы": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "поливаете цветы": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "поливают цветы": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "поп. · счёт": [
+  "5-bukv.html"
+ ],
+ "попытка": [
+  "vzlomshik.html"
+ ],
+ "попытки": [
+  "5-bukv.html",
+  "vzlomshik.html"
+ ],
+ "попытки, чтобы догнать": [
+  "vzlomshik.html"
+ ],
+ "попытку": [
+  "vzlomshik.html"
+ ],
+ "попыток": [
+  "vzlomshik.html"
+ ],
+ "поют куплет по выбору победителя": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "поёт куплет по выбору победителя": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "поёте куплет по выбору победителя": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "придумано соперником": [
+  "index.html"
+ ],
+ "придумывает ужин на завтра": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "придумываете ужин на завтра": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "придумывают ужин на завтра": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "продолжает ход": [
+  "dots-boxes.html"
+ ],
+ "проиграет": [
+  "index.html"
+ ],
+ "проиграют": [
+  "index.html"
+ ],
+ "пылесосит в комнате": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "пылесосите в комнате": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "пылесосят в комнате": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "р": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "раза": [
+  "viselica.html"
+ ],
+ "рассказывает анекдот": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "рассказываете анекдот": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "рассказывают анекдот": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "раунд": [
+  "tour.js"
+ ],
+ "решающая": [
+  "index.html"
+ ],
+ "решающая игра": [
+  "index.html"
+ ],
+ "с": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "сегодня": [
+  "index.html"
+ ],
+ "сегодня {} : {}": [
+  "index.html (склейка)"
+ ],
+ "сентября": [
+  "index.html"
+ ],
+ "слово": [
+  "5-bukv.html"
+ ],
+ "сложный": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "собирает со стола": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "собираете со стола": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "собирают со стола": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "соперник": [
+  "dobble.html",
+  "magnitniy-boy.html",
+  "memo-duel.html"
+ ],
+ "сумма": [
+  "zahlopni-yaschik.html"
+ ],
+ "т": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "три раза говорит «ты сегодня сильнее»": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "три раза говорите «ты сегодня сильнее»": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "три раза говорят «ты сегодня сильнее»": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "турнир.": [
+  "index.html"
+ ],
+ "у": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "уступает пульт на вечер": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "уступаете пульт на вечер": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "уступают пульт на вечер": [
+  "5-bukv.html",
+  "dobble.html",
+  "dots-boxes.html",
+  "dvoeplay.html",
+  "index.html",
+  "magnitniy-boy.html",
+  "matreshka.html",
+  "memo-duel.html",
+  "viselica.html",
+  "vzlomshik.html",
+  "zahlopni-yaschik.html"
+ ],
+ "ф": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "фант": [
+  "index.html"
+ ],
+ "февраля": [
+  "index.html"
+ ],
+ "фишка, осталось": [
+  "matreshka.html"
+ ],
+ "х": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ход": [
+  "memo-duel.html"
+ ],
+ "ход снова": [
+  "memo-duel.html"
+ ],
+ "ходов, у игры": [
+  "net.js"
+ ],
+ "ходят": [
+  "dvoeplay.html"
+ ],
+ "ц": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ч": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ш": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "щ": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ъ": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ы": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ь": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "э": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "ю": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "я": [
+  "5-bukv.html",
+  "viselica.html"
+ ],
+ "января": [
+  "index.html"
+ ],
+ "— бросьте кубики": [
+  "zahlopni-yaschik.html"
+ ],
+ "— введите слово": [
+  "5-bukv.html"
+ ],
+ "— выберите фишку": [
+  "matreshka.html"
+ ],
+ "— есть в коде, но стоит не там": [
+  "vzlomshik.html"
+ ],
+ "— проведите линию": [
+  "dots-boxes.html"
+ ],
+ "— теперь роли меняются": [
+  "tour.js"
+ ],
+ "— цифра на своём месте,": [
+  "vzlomshik.html"
+ ]
+}

@@ -557,7 +557,7 @@ var NET = (function(){
     queue.length = 0;
     seedRound();
     document.body.classList.add('np-play');
-    fire('begin', { seat:api_.seat, round:api_.round, seed:api_.seed, rng:api_.rng });
+    fire('begin', { seat:api_.seat, round:api_.round, seed:api_.seed, rng:api_.rng, game:api_.game });
     announce('Соперник подключился');
     poll(500);
   }
@@ -566,10 +566,12 @@ var NET = (function(){
     el.make.disabled = true; el.make.textContent = 'Создаём…';
     el.code.textContent = '·····';
     api_.myName = myName();
-    call('create', { game: opt ? (opt.roomGame || opt.game) : 'dvoeplay', name: api_.myName, free: free() }).then(function(res){
+    /* игра комнаты; в играх со словами — с языком словаря («5-bukv:en»), его берёт и второй игрок */
+    var game = opt ? (typeof opt.roomGame === 'function' ? opt.roomGame() : (opt.roomGame || opt.game)) : 'dvoeplay';
+    call('create', { game: game, name: api_.myName, free: free() }).then(function(res){
       el.make.disabled = false; el.make.textContent = 'Создать комнату';
       if (res.status !== 200){ say(res.body.error || 'Не получилось создать комнату'); return; }
-      api_.code = res.body.code; api_.token = res.body.token;
+      api_.code = res.body.code; api_.token = res.body.token; api_.game = game;
       api_.seat = 1; api_.round = 0; api_.seed = res.body.seed;
       api_.on = true; api_.live = false; api_.oppLeft = false; api_.oppOnline = false;
       api_.oppName = '';
@@ -584,10 +586,12 @@ var NET = (function(){
     if (code.length !== 5){ say('Нужны пять цифр'); return; }
     el.join.disabled = true; el.join.textContent = 'Входим…';
     api_.myName = myName();
-    call('join', { code: code, game: opt ? (opt.roomGame || opt.game) : undefined, name: api_.myName }).then(function(res){
+    /* joinGame «5-bukv:*» — войти в комнату этой игры на любом языке (сервер сверяет игру без языка) */
+    var game = opt ? (opt.joinGame ? opt.joinGame() : (typeof opt.roomGame === 'function' ? opt.roomGame() : (opt.roomGame || opt.game))) : undefined;
+    call('join', { code: code, game: game, name: api_.myName }).then(function(res){
       el.join.disabled = false; el.join.textContent = 'Войти';
       if (res.status !== 200){ say(res.body.error || 'Не получилось войти'); return; }
-      api_.code = code; api_.token = res.body.token;
+      api_.code = code; api_.token = res.body.token; api_.game = res.body.game || game;
       api_.seat = 2; api_.round = res.body.round | 0; api_.seed = res.body.seed;
       api_.on = true; api_.oppLeft = false; api_.oppOnline = true;
       api_.oppName = res.body.oppName || '';
@@ -753,9 +757,10 @@ var NET = (function(){
   function share(){
     var url = location.origin + location.pathname + '?room=' + api_.code;
     var name = (opt && opt.title) ? opt.title : 'dvoeplay';
+    var T = window.T || function(s){ return s; };   /* текст уходит в системное окно — переводим сами (i18n.js) */
     if (navigator.share){
-      navigator.share({ title: 'dvoeplay — ' + name,
-        text: 'Заходи в «' + name + '», код комнаты ' + api_.code, url: url })
+      navigator.share({ title: 'dvoeplay — ' + T(name),
+        text: T('Заходи в «' + name + '», код комнаты ' + api_.code), url: url })
         .catch(function(){});
       return;
     }

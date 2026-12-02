@@ -2,6 +2,9 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<script src="i18n.js"></script>
+<script src="words-en.js"></script>
+<script src="words-es.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1C1C1E" media="(prefers-color-scheme: dark)">
@@ -1862,6 +1865,7 @@ document.addEventListener('keydown',function(e){
   }
 });
 function startGame(m){
+  if(m!==3 && typeof useLang==='function') useLang(OWN_LANG);   /* после сетевой партии на чужом языке — свой словарь */
   mode=m;
   wins=[0,0,0]; solved=0; played=0; setter=2;
   gameEl.classList.toggle('duo',duo());
@@ -1891,9 +1895,11 @@ document.getElementById('toMenu').addEventListener('click',toMenu);
    по этому и различаем. */
 NET.init({
   game:'viselica',
+  roomGame:function(){ useLang(OWN_LANG); return WLANG==='ru'?'viselica':'viselica:'+WLANG; },
+  joinGame:function(){ return 'viselica:*'; },
   title:'Быстрая виселица',
   applied:function(){ return plies; },
-  begin:function(c){ net.seat=c.seat; net.round=c.round; startGame(3); },
+  begin:function(c){ net.seat=c.seat; net.round=c.round; useLang(langOf(c.game)); startGame(3); },
   round:function(c){ net.round=c.round; closeSheet(false); newRound(false); },
   move:function(v){
     v=String(v||'');
@@ -1911,6 +1917,39 @@ function fitDebounced(){
 window.addEventListener('resize',fitDebounced);
 window.addEventListener('orientationchange',function(){ setTimeout(fit,250); });
 if(window.ResizeObserver) new ResizeObserver(fitDebounced).observe(arenaEl);
+
+/* ===================== ЯЗЫК СЛОВ =====================
+   Как в «5 буквах»: русские слова — здесь, английские и испанские — words-en.js / words-es.js; по сети — язык
+   комнаты («viselica», «viselica:en», «viselica:es»), чтобы у загадывающего и отгадывающего была одна клавиатура. */
+var RU_SET={pool:POOL, words:WORDS, alpha:ALPHABET, kbd:kbdEl.innerHTML, mini:MINI_WORD,
+  back:kbdEl.querySelector('[data-k="BACK"]').outerHTML, ent:kbdEl.querySelector('[data-k="ENTER"]').outerHTML};
+var WLANG='ru', LSETS={ru:RU_SET};
+/* клавиатура языка: ряды букв + прежние «стереть» и «✓»; средний ряд сдвинут на полклавиши на каждую недостающую */
+function kbdHtml(rows){
+  var back=RU_SET.back, ent=RU_SET.ent, top=rows[0].length;
+  var k=function(c){ return '<button class="key" type="button" data-k="'+c+'">'+c+'</button>'; };
+  var pad=top>rows[1].length ? ' style="padding:0 calc((100% + var(--kgap)) * '+(top-rows[1].length)+' / '+(2*top)+')"' : ' style="padding:0"';
+  return '<div class="krow">'+rows[0].split('').map(k).join('')+'</div>'+
+         '<div class="krow mid"'+pad+'>'+rows[1].split('').map(k).join('')+'</div>'+
+         '<div class="krow">'+back+rows[2].split('').map(k).join('')+ent+'</div>';
+}
+function langOf(game){ var m=/:(en|es)$/.exec(String(game||'')); return m?m[1]:'ru'; }
+function wordSet(L){
+  if(LSETS[L]) return LSETS[L];
+  var D=window.DVOE_WORDS_ALL&&window.DVOE_WORDS_ALL[L];
+  if(!D) return null;
+  var all=D.w4.concat(D.w5,D.w6);
+  return LSETS[L]={pool:[D.w4.concat(D.w5), D.w6, all], words:all, alpha:D.alphabet, kbd:kbdHtml(D.kbd), mini:L==='es'?'casa':'word'};
+}
+function useLang(L){
+  var S=wordSet(L)||RU_SET;
+  if(S===RU_SET) L='ru';
+  if(L===WLANG) return;
+  WLANG=L; POOL=S.pool; WORDS=S.words; ALPHABET=S.alpha; MINI_WORD=S.mini;
+  kbdEl.innerHTML=S.kbd; keyState={}; used={};
+}
+var OWN_LANG=window.LANG||'ru';
+useLang(OWN_LANG);
 
 window.DPPreview={play:playMini,still:stillMini,stop:function(){ miniTimers.forEach(clearTimeout); miniTimers=[]; }};
 playMini();

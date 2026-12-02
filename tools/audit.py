@@ -141,6 +141,7 @@ sw = io.open(os.path.join(PUB, 'sw.js'), encoding='utf-8').read()
 listed = set(re.findall(r"^  '([^']+)',?$", sw, re.M)) - {'./'}
 real = set(f for f in os.listdir(PUB)
            if f.endswith('.html') or f in ('net.js', 'tour.js', 'motion.js', 'motion.css', 'manifest.webmanifest')
+           or (f.endswith('.js') and (f.startswith('i18n') or f.startswith('words-')))   # перевод и словари (02.12.2026)
            or f.endswith('.svg'))
 for f in sorted(real - listed): bad('sw.js', 'файл ' + f + ' не попадёт в кеш — без сети не откроется')
 for f in sorted(listed - real):

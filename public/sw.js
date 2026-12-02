@@ -27,9 +27,10 @@
    v8 — 08.10.2026, «Доббль»: два диска и цветные значки;
    v9 — 08.10.2026, новый набор иллюстраций «Доббля» и безопасные поля рисунков;
    v10 — 08.10.2026, замкнутые контуры шести предметов и четыре листа клевера;
-   v11 — 24.11.2026, страница конфиденциальности и поддержки privacy.html. */
+   v11 — 24.11.2026, страница конфиденциальности и поддержки privacy.html.
+   v12 — 02.12.2026, перевод на английский и испанский: i18n.js, i18n-en.js, i18n-es.js, words-en.js, words-es.js. */
 
-const VERSION = 'dvoeplay-v11';
+const VERSION = 'dvoeplay-v12';
 
 /* всё, без чего приложение не откроется без сети; список сверяет audit.py */
 const FILES = [
@@ -51,7 +52,12 @@ const FILES = [
   'zahlopni-yaschik.html',
   'dobble.html',
   'vzlomshik.html',
-  'privacy.html'
+  'privacy.html',
+  'i18n.js',
+  'i18n-en.js',
+  'i18n-es.js',
+  'words-en.js',
+  'words-es.js'
 ];
 
 self.addEventListener('install', (e) => {

@@ -6,6 +6,20 @@ import WebKit
 /// между играми и относительный адрес сервера /api/…, который приложение пересылает на сайт сборника (сетевая игра).
 final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKScriptMessageHandler {
     static let scheme = "dvoeplay-app"
+
+    /// Язык игр (site/i18n.js): первый из языков телефона, который знает сборник. В WKWebView navigator.language —
+    /// язык самого приложения, а не телефона, поэтому язык передаём сами (window.DVOE_LANG).
+    /// Русский — и для языков бывшего СССР (как в i18n.js), испанский — es, иначе английский.
+    static let language: String = {
+        let ru: Set<String> = ["ru", "uk", "be", "kk", "ky", "uz", "tg", "hy", "az", "ka", "tt", "ba", "cv", "os"]
+        for id in Locale.preferredLanguages {
+            let code = String(id.lowercased().prefix(while: { $0 != "-" && $0 != "_" }))
+            if ru.contains(code) { return "ru" }
+            if code == "es" { return "es" }
+            if code == "en" { return "en" }
+        }
+        return "en"
+    }()
     private var web: WKWebView!
     private let site = SiteHandler()
 
@@ -24,6 +38,7 @@ final class WebViewController: UIViewController, WKNavigationDelegate, WKUIDeleg
         config.userContentController.add(WeakHandler(self), name: "dvoe")
         config.userContentController.addUserScript(WKUserScript(source: """
             navigator.vibrate=function(p){ try{ webkit.messageHandlers.dvoe.postMessage({t:'haptic',v:p}); }catch(e){} return true; };
+            window.DVOE_LANG='\(Self.language)';
             """, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #if DEBUG
         // для проверок: код из переменной DVOE_DEBUG_JS выполняется до страницы (например, задаёт память в localStorage).

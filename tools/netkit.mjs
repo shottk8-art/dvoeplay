@@ -49,11 +49,12 @@ export async function launch(opts = {}){
            '--disable-backgrounding-occluded-windows',
            '--disable-renderer-backgrounding']
   });
-  if (opts.locked) return browser;
+  /* Сборник переведён (i18n.js): язык берётся из языка браузера. Проверки написаны по русским надписям —
+     по умолчанию русский; английский и испанский проверяет test-i18n.mjs (opts.locale или свой locale в newContext). */
   const make = browser.newContext.bind(browser);
-  browser.newContext = async (...args) => {
-    const ctx = await make(...args);
-    await ctx.addInitScript(unlockAll, HARD_IDS);
+  browser.newContext = async (o = {}, ...rest) => {
+    const ctx = await make({ locale: opts.locale || 'ru-RU', ...o }, ...rest);
+    if (!opts.locked) await ctx.addInitScript(unlockAll, HARD_IDS);
     return ctx;
   };
   return browser;

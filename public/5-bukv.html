@@ -2,6 +2,9 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<script src="i18n.js"></script>
+<script src="words-en.js"></script>
+<script src="words-es.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1C1C1E" media="(prefers-color-scheme: dark)">
@@ -1539,6 +1542,7 @@ document.addEventListener('keydown',function(e){
   if(low.length===1 && ALPHABET.indexOf(low)>=0){ onLetter(low); }
 });
 function startGame(m){
+  if(m!==3 && typeof useLang==='function') useLang(OWN_LANG);   /* после сетевой партии на чужом языке — свой словарь */
   mode=m;
   wins=[0,0,0]; solved=0; played=0; starter=2;
   gameEl.classList.toggle('duo',duo());
@@ -1568,9 +1572,11 @@ document.getElementById('toMenu').addEventListener('click',toMenu);
    ход — это слово целиком, а загадано оно от общего зерна комнаты. */
 NET.init({
   game:'5-bukv',
+  roomGame:function(){ useLang(OWN_LANG); return WLANG==='ru'?'5-bukv':'5-bukv:'+WLANG; },
+  joinGame:function(){ return '5-bukv:*'; },
   title:'5 букв',
   applied:function(){ return plies; },
-  begin:function(c){ net.seat=c.seat; net.round=c.round; startGame(3); },
+  begin:function(c){ net.seat=c.seat; net.round=c.round; useLang(langOf(c.game)); startGame(3); },
   round:function(c){ net.round=c.round; closeSheet(false); newRound(); },
   move:function(v){ applyGuess(v); },
   ended:toMenu
@@ -1827,6 +1833,41 @@ var VALID=(function(){
   return map;
 })();
 function isWord(w){ return VALID[w]===1; }
+
+/* ===================== ЯЗЫК СЛОВ =====================
+   Русский словарь — в этом файле; английский и испанский — words-en.js / words-es.js (tools/words-build.py).
+   Язык слов — язык интерфейса (i18n.js), а по сети — язык комнаты: игра комнаты «5-bukv» (русский),
+   «5-bukv:en», «5-bukv:es»; второй игрок входит по «5-bukv:*» и берёт язык хозяина — слово у обоих одно. */
+var RU_SET={words:WORDS, valid:VALID, alpha:ALPHABET, kbd:kbdEl.innerHTML, mini:MINI_WORD,
+  back:kbdEl.querySelector('[data-k="BACK"]').outerHTML, ent:kbdEl.querySelector('[data-k="ENTER"]').outerHTML};
+var WLANG='ru', LSETS={ru:RU_SET};
+/* клавиатура языка: ряды букв + прежние «стереть» и «✓»; средний ряд сдвинут на полклавиши на каждую недостающую */
+function kbdHtml(rows){
+  var back=RU_SET.back, ent=RU_SET.ent, top=rows[0].length;
+  var k=function(c){ return '<button class="key" type="button" data-k="'+c+'">'+c+'</button>'; };
+  var pad=top>rows[1].length ? ' style="padding:0 calc((100% + var(--kgap)) * '+(top-rows[1].length)+' / '+(2*top)+')"' : ' style="padding:0"';
+  return '<div class="krow">'+rows[0].split('').map(k).join('')+'</div>'+
+         '<div class="krow mid"'+pad+'>'+rows[1].split('').map(k).join('')+'</div>'+
+         '<div class="krow">'+back+rows[2].split('').map(k).join('')+ent+'</div>';
+}
+function langOf(game){ var m=/:(en|es)$/.exec(String(game||'')); return m?m[1]:'ru'; }
+function wordSet(L){
+  if(LSETS[L]) return LSETS[L];
+  var D=window.DVOE_WORDS_ALL&&window.DVOE_WORDS_ALL[L], m={}, i;
+  if(!D) return null;
+  for(i=0;i<D.valid.length;i+=5) m[D.valid.substr(i,5)]=1;
+  return LSETS[L]={words:D.answers, valid:m, alpha:D.alphabet, kbd:kbdHtml(D.kbd), mini:L==='es'?'letra':'words'};
+}
+function useLang(L){
+  var S=wordSet(L)||RU_SET;
+  if(S===RU_SET) L='ru';
+  if(L===WLANG) return;
+  WLANG=L; WORDS=S.words; VALID=S.valid; ALPHABET=S.alpha; MINI_WORD=S.mini;
+  EASY=WORDS.filter(function(w){ return !hasRepeat(w); }); HARD=WORDS.filter(hasRepeat);
+  kbdEl.innerHTML=S.kbd; keyState={};
+}
+var OWN_LANG=window.LANG||'ru';
+useLang(OWN_LANG);
 
 window.DPPreview={play:playMini,still:stillMini,stop:function(){ miniTimers.forEach(clearTimeout); miniTimers=[]; }};
 playMini();

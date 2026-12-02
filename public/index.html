@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<script src="i18n.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1C1C1E" media="(prefers-color-scheme: dark)">
@@ -1254,7 +1255,7 @@ var HERO_ART={
   /* 5 букв: слово переворачивается и загорается */
   '5-bukv':'<div class="hero-art ha-5b" aria-hidden="true">'+
     cols(5,function(x,i){ return '<i class="t" style="left:'+x+'px;animation-delay:'+(i*0.11)+'s">'+
-                                 'СЛОВО'.charAt(i)+'</i>'; },30)+
+                                 (window.T?T('СЛОВО'):'СЛОВО').charAt(i)+'</i>'; },30)+
   '</div>',
 
   /* Доббль: две карты, и один и тот же символ вспыхивает на обеих */
@@ -1280,7 +1281,7 @@ var HERO_ART={
     '<i class="hang"><i class="rope"></i><i class="head"></i></i>'+
     cols(3,function(x,i){ return '<i class="sl" style="left:'+(70+x)+'px"></i>'+
                                  '<i class="lt" style="left:'+(70+x)+'px;animation-delay:'+(i*0.13)+'s">'+
-                                 'КОТ'.charAt(i)+'</i>'; },28)+
+                                 (window.T?T('КОТ'):'КОТ').charAt(i)+'</i>'; },28)+
   '</div>',
 
   /* Захлопни ящик: кубик катится, цифры захлопываются */
