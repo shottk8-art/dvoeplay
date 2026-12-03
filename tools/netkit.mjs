@@ -39,6 +39,25 @@ function unlockAll(ids){
   }catch(e){}
 }
 
+function huntScript(){
+  const CYR = /[А-Яа-яЁё]/, seen = new Set();
+  window.DVOE_I18N_MISS = k => { if (!seen.has('m' + k)){ seen.add('m' + k); try { window.__hunt('miss', k, location.pathname); } catch(e){} } };
+  const vis = el => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity > 0.05; };
+  const report = t => { if (!seen.has('t' + t)){ seen.add('t' + t); try { window.__hunt('text', t, location.pathname); } catch(e){} } };
+  function scan(){
+    if (!document.body) return;
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
+    while ((n = w.nextNode())){
+      const t = n.nodeValue.trim(), el = n.parentElement;
+      if (!t || !CYR.test(t) || !el || el.closest('script,style,[data-notr],input,textarea,noscript')) continue;
+      if (vis(el)) report(t.slice(0, 160));
+    }
+    document.querySelectorAll('[aria-label],[placeholder],[title]').forEach(el => ['aria-label','placeholder','title'].forEach(a => { const v = el.getAttribute(a); if (v && CYR.test(v) && !el.closest('[data-notr]')) report('@' + a + ': ' + v.slice(0, 120)); }));
+    if (CYR.test(document.title)) report('@title: ' + document.title);
+  }
+  setInterval(scan, 250);
+}
+
 export async function launch(opts = {}){
   /* Два окна в одном браузере: невидимому Chromium придерживает таймеры, и
      игра там отстаёт. У живых игроков по телефону на каждого, так что это
@@ -51,10 +70,21 @@ export async function launch(opts = {}){
   });
   /* Сборник переведён (i18n.js): язык берётся из языка браузера. Проверки написаны по русским надписям —
      по умолчанию русский; английский и испанский проверяет test-i18n.mjs (opts.locale или свой locale в newContext). */
+  /* Охота за русским текстом: I18N_HUNT=en|es I18N_HUNT_OUT=файл — все окна на этом языке, и любой видимый
+     кириллический текст (в любой момент партии) и фраза мимо словаря пишутся в файл. Проверки при этом,
+     конечно, падают — они написаны по русским надписям; смысл в списке находок (tools/i18n-hunt.mjs). */
+  const HUNT = process.env.I18N_HUNT, HUNT_OUT = process.env.I18N_HUNT_OUT;
   const make = browser.newContext.bind(browser);
   browser.newContext = async (o = {}, ...rest) => {
-    const ctx = await make({ locale: opts.locale || 'ru-RU', ...o }, ...rest);
+    const ctx = HUNT
+      ? await make({ ...o, locale: HUNT === 'es' ? 'es-ES' : 'en-US' }, ...rest)
+      : await make({ locale: opts.locale || 'ru-RU', ...o }, ...rest);
     if (!opts.locked) await ctx.addInitScript(unlockAll, HARD_IDS);
+    if (HUNT && HUNT_OUT){
+      const { appendFileSync } = await import('node:fs');
+      await ctx.exposeFunction('__hunt', (kind, text, url) => appendFileSync(HUNT_OUT, JSON.stringify({ kind, text, url: String(url).replace(/^.*\//, '').replace(/\?.*$/, '') }) + '\n'));
+      await ctx.addInitScript(huntScript);
+    }
     return ctx;
   };
   return browser;

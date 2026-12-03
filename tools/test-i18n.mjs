@@ -5,6 +5,7 @@
    английские слова и клавиатуру, по-русски всё как было.
    Запуск при работающем сервере: node tools/test-i18n.mjs  (или TEST_BASE_URL=… node tools/test-i18n.mjs) */
 import { BASE, wait, reporter, launch, lobby, until } from './netkit.mjs';
+import { PHRASES } from './i18n-phrases.mjs';
 
 const rep = reporter();
 const ok = rep.ok;
@@ -82,6 +83,12 @@ for (const lang of ['en', 'es']){
   ok('все фразы нашлись в словаре', miss.size === 0, miss.size ? miss.size + ' фраз' : '');
   [...miss].slice(0, 60).forEach(k => console.log('     нет в словаре: ' + JSON.stringify(k)));
   ok('ошибок на страницах нет', errors.length === 0, errors.slice(0, 3).join(' | '));
+
+  /* фразы, которые игры склеивают в коде: каждая переводится целиком (имена игроков остаются) */
+  await p.goto(BASE + 'index.html'); await wait(500);
+  const left = await p.evaluate(list => list.map(s => [s, window.T(s)]).filter(([s, t]) => /[А-Яа-яЁё]/.test(t.replace(/<b>Лев<\/b>|<i>Ася<\/i>|Аня|Карл|Петрова/g, ''))), PHRASES);
+  ok('склеенные фразы переведены (' + PHRASES.length + ')', left.length === 0, left.length + ' фраз');
+  left.slice(0, 80).forEach(([s, t]) => console.log('     ' + JSON.stringify(s) + ' → ' + JSON.stringify(t)));
 
   /* словесные игры: свой словарь и клавиатура */
   await p.goto(BASE + '5-bukv.html'); await wait(700);

@@ -43,28 +43,69 @@
     dict = Object.create(null); pats = [];
     for (var k in all){
       if (!Object.prototype.hasOwnProperty.call(all, k)) continue;
-      if (k.indexOf('{}') >= 0){
-        var re = '^' + k.split('{}').map(function(p){ return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('(.*?)') + '$';
-        pats.push({ re: new RegExp(re), to: all[k], n: k.split('{}').length - 1, len: k.length });
+      if (/\{[}#_]/.test(k)){
+        /* {} — любой кусок, {#} — только число («Ход {#}» — «Turn 1», а «Ход {}» — «Red's turn»),
+           {_} — кусок, которого в переводе нет («2 буквы на месте» → «2 in place») */
+        var bits = k.split(/(\{\}|\{#\}|\{_\})/), re = '^';
+        for (var bi = 0; bi < bits.length; bi++){
+          if (bits[bi] === '{}') re += '(.*?)';
+          else if (bits[bi] === '{_}') re += '(?:.*?)';
+          else if (bits[bi] === '{#}') re += '(\\d+)';
+          else re += bits[bi].replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        }
+        pats.push({ re: new RegExp(re + '$'), to: all[k].replace(/\{#\}/g, '{}'), len: k.length + (k.indexOf('{#}') >= 0 ? 0.5 : 0) });
       } else dict[k] = all[k];
     }
-    pats.sort(function(a, b){ return b.len - a.len; });      // сначала длинные шаблоны: они точнее
+    pats.sort(function(a, b){ return b.len - a.len; });      // сначала длинные шаблоны (и числовые при равной длине): они точнее
     return true;
   }
+  /* разделители составной фразы; шаблон, чей {} захватил разделитель («Ходит {}» на «Ходит Аня · попытка 2 из 4»),
+     уступает переводу по частям, если тот удался */
+  var SEP = /\s[—–:·]\s|[.!?:]\s/, spanned = false;
+  /* имя игрока: одно-два слова, ни одно не начинается со строчной русской буквы («Аня», «<b>Лев</b>», «Anna K») */
+  var NAME = /^[^\sа-яё]\S*( [^\sа-яё]\S*)?$/;
   function core(s, depth){
+    spanned = false;
     if (s in dict) return dict[s];
     var m, i, j, out, parts;
     for (i = 0; i < pats.length; i++){
       m = pats[i].re.exec(s);
       if (!m) continue;
       parts = pats[i].to.split('{}'); out = parts[0];
+      var bad = false, span = false;
       for (j = 1; j < parts.length; j++){
-        var g = m[j] != null ? m[j] : '';
-        out += (depth < 3 && CYR.test(g) ? list(g, depth + 1) : g) + parts[j];
+        var g = m[j] != null ? m[j] : '', t = depth < 3 && CYR.test(g) ? list(g, depth + 1) : g;
+        if (SEP.test(g)) span = true;
+        if (CYR.test(t) && CYR.test(g) && t === g && !NAME.test(g)) bad = true;   // кусок не перевёлся — шаблон не тот («{} и {}» на «Начать: Точки и квадраты»)
+        out += t + parts[j];
       }
+      if (bad) continue;
+      spanned = span;
       return out;
     }
     return null;
+  }
+  /* Готовая фраза: число и слово согласуем («21 попытку» — по-русски единственное число, а «21 try» — нет),
+     а фразу, которая по-русски с большой буквы, начинаем с большой («Победили красные» → «red won» → «Red won»). */
+  var NOUNS = LANG === 'en'
+    ? { try: 'tries', game: 'games', mistake: 'mistakes', magnet: 'magnets', letter: 'letters', evening: 'evenings', point: 'points', win: 'wins', draw: 'draws' }
+    : { intento: 'intentos', partida: 'partidas', error: 'errores', 'imán': 'imanes', letra: 'letras', juego: 'juegos', tarde: 'tardes', empate: 'empates' };
+  var ONE = {}, NRE;
+  (function(){ var w = [], k; for (k in NOUNS){ ONE[NOUNS[k]] = k; ONE[k] = k; w.push(k, NOUNS[k]); }
+    w.sort(function(a, b){ return b.length - a.length; });
+    NRE = new RegExp('(^|[^\\d.,])(\\d+) (' + w.join('|') + ')(?![\\wáéíóúñ])', 'g'); })();
+  function polish(h, key){
+    h = h.replace(NRE, function(m, pre, n, w){ var one = ONE[w]; return pre + n + ' ' + (n === '1' ? one : NOUNS[one]); });
+    if (/^[А-ЯЁ]/.test(key) && /^[a-záéíóúñ]/.test(h)) h = h.charAt(0).toUpperCase() + h.slice(1);
+    if (LANG === 'es') h = h.replace(/\bquedan 1 /g, 'queda 1 ');
+    return h;
+  }
+  /* «Аня молчит целую минуту», «Красные моют пол» — имя или сторона + фраза из словаря */
+  function named(k){
+    var mm = /^(\S+) (.+)$/.exec(k);
+    if (!mm || !(mm[2] in dict) || CYR.test(dict[mm[2]])) return null;
+    var who = mm[1] in dict ? dict[mm[1]] : NAME.test(mm[1]) ? mm[1] : null;
+    return who == null ? null : who + ' ' + dict[mm[2]];
   }
   /* кусок из шаблона: «молния, клевер, ключ» — переводим по словам, если целиком в словаре нет */
   function list(g, depth){
@@ -81,23 +122,39 @@
     var hit = cache[key];
     if (hit === undefined){
       hit = core(key, depth || 0);
-      if (hit == null && /\s[—–:·]\s|[.!?]\s/.test(key)){
-        /* составная фраза «А — Б» / «А. Б»: переводим по частям */
-        var bits = key.split(/(\s[—–:·]\s|[.!?]\s)/), ok = true;
-        hit = bits.map(function(b, bi){
+      if (!(key in dict) && /[.!?]$/.test(key) && (key.slice(0, -1) in dict)) hit = dict[key.slice(0, -1)] + key.slice(-1);   // «Ход красных.» — точное совпадение важнее шаблона
+      if ((hit == null || spanned) && SEP.test(key)){
+        /* составная фраза «А — Б» / «А. Б» / «А: Б»: переводим по частям */
+        var bits = key.split(/(\s[—–:·]\s|[.!?:]\s)/), ok = true, usedName = false, before = hit;
+        var whole = bits.map(function(b, bi){
           if (!CYR.test(b)) return b;
           var d = (depth || 0) + 1, t = core(b.trim(), d), nx = bits[bi + 1] || '';
-          if (t == null && /^[.!?]/.test(nx)){             // «Фраза.» есть в словаре вместе с точкой
+          if (t == null && /^[.!?:]/.test(nx)){            // «Фраза.» есть в словаре вместе с точкой
             t = core(b.trim() + nx.charAt(0), d);
-            if (t != null) t = t.replace(/[.!?]$/, '');
+            if (t != null) t = t.replace(/[.!?:]$/, '');
           }
+          if (t == null && /[.!?]$/.test(b.trim())){        // последняя часть «… Ваш замок.» — без точки
+            t = core(b.trim().slice(0, -1), d);
+            if (t != null) t += b.trim().slice(-1);
+          }
+          if (t == null) t = named(b.trim().replace(/[.]$/, '')) ;
+          if (t != null && /[.]$/.test(b.trim()) && !/[.]$/.test(t)) t += '.';
+          var pv = bits[bi - 1] || '';
+          if (t == null && NAME.test(b.trim().replace(/\.$/, '')) && !/[?!\d]/.test(b) && (bi === 0 || /[:·—]\s$/.test(pv))){ usedName = true; return b; }   // имя игрока («Ход: Аня. Ваш замок.») остаётся как есть
           if (t == null) ok = false;
           return t == null ? b : t;
         }).join('');
-        if (!ok) hit = null;
+        if (ok && !(before != null && usedName)) hit = whole;   // шаблон, захвативший разделитель, уступает только чистому переводу по частям
       }
+      if (hit == null && /[.!?]$/.test(key)){
+        /* «Буква А есть в слове.» — в словаре без точки */
+        var bare = tr(key.slice(0, -1), depth);
+        if (bare !== key.slice(0, -1)) hit = bare + key.slice(-1);
+      }
+      if (hit == null) hit = named(key);
+      if (hit != null && !depth) hit = polish(hit, key);
       cache[key] = hit === undefined ? null : hit;
-      if (hit == null && key.length > 1 && window.DVOE_I18N_MISS) window.DVOE_I18N_MISS(key);
+      if (hit == null && !depth && key.length > 1 && window.DVOE_I18N_MISS) window.DVOE_I18N_MISS(key);
     }
     if (hit == null) return s;
     var lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0];

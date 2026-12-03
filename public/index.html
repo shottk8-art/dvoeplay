@@ -1837,7 +1837,8 @@ function wireSetup(){
     /* фант — одна фраза: «Готово» на клавиатуре заканчивает набор, а не переносит строку */
     f.addEventListener('keydown',function(e){ if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); try{ f.blur(); }catch(err){} } });
     el('tzIdea').addEventListener('click',function(){
-      f.value=FORFEIT[(Math.random()*FORFEIT.length)|0][2];
+      var idea=FORFEIT[(Math.random()*FORFEIT.length)|0][2];
+      f.value=window.T?T(idea):idea;     /* подсказка — на языке интерфейса */
       hide.disabled=false; grow();
     });
     hide.addEventListener('click',function(){
@@ -1897,13 +1898,13 @@ function openEnd(){
     if(rv.classList.contains('shown')) return;
     /* текст фанта попадает на страницу только сейчас — до нажатия его нет нигде, даже в разметке */
     var who=tzNm(l-1)+' '+tzV(l-1,'выполняет','выполняют')+' фант';
-    rv.querySelector('.tz-open').innerHTML='<i>'+esc(who)+'</i><b>«'+esc(t.f[l-1])+'»</b><em>придумано соперником</em>';
+    rv.querySelector('.tz-open').innerHTML='<i>'+esc(who)+'</i><b data-notr>«'+esc(t.f[l-1])+'»</b><em>придумано соперником</em>';
     rv.classList.add('shown'); sc.hidden=false;
     FX.fire([14,60,26],'success');
-    announce(who+': '+t.f[l-1]);
+    announce((window.T?T(who):who)+': '+t.f[l-1],true);   /* фант пишут сами игроки — его не переводим */
   });
   sc.addEventListener('click',function(){
-    sc.innerHTML='А это ждало бы: <b>'+esc(tzNm(w-1))+'</b> — «'+esc(t.f[w-1])+'»';
+    sc.innerHTML='А это ждало бы: <b>'+esc(tzNm(w-1))+'</b> — <span data-notr>«'+esc(t.f[w-1])+'»</span>';
   });
   backdrop.classList.add('on'); tzEnd.classList.add('on');
 }
@@ -2025,9 +2026,11 @@ document.getElementById('whoBtn').addEventListener('click',openWho);
 document.getElementById('whoClose').addEventListener('click',closeWho);
 
 /* строка для скринридера — та же, что во всех играх */
-function announce(t){
+function announce(t,raw){
   var el=document.getElementById('live');
-  if(el) el.textContent=t;
+  if(!el) return;
+  if(raw) el.setAttribute('data-notr',''); else el.removeAttribute('data-notr');
+  el.textContent=t;
 }
 
 /* ---------- переключатель звука ---------- */

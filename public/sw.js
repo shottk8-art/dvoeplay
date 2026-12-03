@@ -30,7 +30,7 @@
    v11 — 24.11.2026, страница конфиденциальности и поддержки privacy.html.
    v12 — 02.12.2026, перевод на английский и испанский: i18n.js, i18n-en.js, i18n-es.js, words-en.js, words-es.js. */
 
-const VERSION = 'dvoeplay-v12';
+const VERSION = 'dvoeplay-v13';
 
 /* всё, без чего приложение не откроется без сети; список сверяет audit.py */
 const FILES = [
